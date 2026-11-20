@@ -1,0 +1,100 @@
+1 [EMA:19] Mesa Enchantress
+1 [SLD:1004] Verduran Enchantress
+1 [EMA:158] Argothian Enchantress
+1 [ONS:261] Enchantress's Presence
+1 [J21:722] Sythis, Harvest's Hand
+1 [DSK:290] Entity Tracker
+1 [CMM:936] Satyr Enchanter
+1 [C18:140] Eidolon of Blossoms
+1 [TSR:228] Seal of Primordium
+1 [CMM:324] Song of the Dryads
+1 [THB:169] Dryad of the Ilysian Grove
+1 [ELD:395] Kenrith's Transformation
+1 [MH3:51] Amphibian Downpour
+1 [DMC:177] Arcane Signet
+1 [CMM:57] Smothering Tithe
+1 [C18:47] Tuvasa the Sunlit
+1 [NEO:14] Go-Shintai of Shared Purpose
+1 [NEO:97] Go-Shintai of Hidden Cruelty
+1 [NEO:144] Go-Shintai of Ancient Wars
+1 [NEO:55] Go-Shintai of Lost Wisdom
+1 [NEO:187] Go-Shintai of Boundless Vigor
+1 [MH2:293] Sterling Grove
+1 [CM1:17] Sylvan Library
+1 [UDS:1] Academy Rector
+1 [CHK:172] Honden of Infinite Rage
+1 [CHK:14] Honden of Cleansing Fire
+1 [CHK:116] Honden of Night's Reach
+1 [CHK:213] Honden of Life's Web
+1 [EMA:54] Honden of Seeing Winds
+1 [CMM:910] Sanctum Weaver
+1 [M21:33] Sanctum of Tranquil Light
+1 [M21:120] Sanctum of Stone Fangs
+1 [M21:157] Sanctum of Shattered Heights
+1 [M21:68] Sanctum of Calm Waters
+1 [M21:381] Sanctum of All
+1 [PRM:60476] Sylvan Scrying
+1 [A25:192] Utopia Sprawl
+1 [CHK:10] Ghostly Prison
+1 [TLE:139] Hei Bai, Forest Guardian
+1 [PRM:36018] Vampiric Tutor
+1 [IMA:210] Supreme Verdict
+1 [TDC:207] Blasphemous Act
+1 [FDN:57] Blasphemous Edict
+1 [KLR:19] Fumigate
+1 [KHM:27] Search for Glory
+1 [TLA:1] Aang's Journey
+1 [CMM:295] Heroic Intervention
+1 [C16:94] Propaganda
+1 [WOE:219] Yenna, Redtooth Regent
+1 [CN2:178] Burgeoning
+1 [PRM:79971] Idyllic Tutor
+1 [NEO:213] Weaver of Harmony
+1 [C16:77] Sphere of Safety
+1 [AFR:26] Moon-Blessed Cleric
+1 [INV:49] Collective Restraint
+1 [C21:104] Soul Snare
+1 [JUD:24] Solitary Confinement
+1 [CLU:275] Breeding Pool
+1 [WOE:256] Evolving Wilds
+1 [ELD:244] Fabled Passage
+1 [ONS:316] Flooded Strand
+3 [RAV:305] Forest
+1 [RTR:241] Hallowed Fountain
+1 [RAV:292] Island
+1 [MH2:476] Marsh Flats
+1 [EXP:25] Misty Rainforest
+1 [RAV:287] Plains
+1 [ME4:250] Savannah
+1 [GRN:258] Temple Garden
+1 [PCA:129] Terramorphic Expanse
+1 [30A:576] Tropical Island
+1 [LEA:284] Tundra
+1 [ZEN:229] Verdant Catacombs
+1 [MH3:440] Windswept Heath
+1 [DSC:327] Yavimaya Coast
+1 [MH2:480] Yavimaya, Cradle of Growth
+1 [PRM:43584] Wooded Foothills
+1 [C19:232] Bojuka Bog
+1 [PGRN:253p] Overgrown Tomb
+1 [GPT:165] Stomping Ground
+1 [MH3:216] Bloodstained Mire
+1 [SLU:1] Marsh Flats
+1 [2ED:279] Bayou
+1 [USG:325] Serra's Sanctum
+1 [RVR:288] Steam Vents
+1 [EXP:17] Polluted Delta
+1 [ME3:210] Scrubland
+1 [ME4:253] Taiga
+1 [PIP:790] Drowned Catacomb
+1 [HOP:155] Swamp
+1 [HOP:158] Mountain
+1 [SLD:128] Godless Shrine
+1 [EXP:24] Arid Mesa
+1 [SLD:131] Sacred Foundry
+1 [DMR:416] Wrath of God
+1 [MB2:240] City of Brass
+1 [30A:101] Demonic Tutor
+SB: 1 [PRM:98059] Go-Shintai of Life's Origin
+LAYOUT MAIN:(1,7)(CMC,false,50)|([PRM:43584],[CLU:275],[WOE:256],[ELD:244],[ONS:316],[RAV:305],[RAV:305],[RAV:305],[RTR:241],[RAV:292],[MH2:476],[EXP:25],[RAV:287],[ME4:250],[GRN:258],[PCA:129],[30A:576],[LEA:284],[ZEN:229],[MH3:440],[DSC:327],[MH2:480],[C19:232],[PGRN:253p],[GPT:165],[MH3:216],[SLU:1],[2ED:279],[USG:325],[RVR:288],[EXP:17],[ME3:210],[ME4:253],[PIP:790],[HOP:155],[HOP:158],[SLD:128],[EXP:24],[SLD:131],[MB2:240])([M21:33],[A25:192],[PRM:36018],[CN2:178],[C21:104])([DMC:177],[EMA:158],[NEO:187],[NEO:55],[ELD:395],[CMM:910],[M21:120],[TSR:228],[MH2:293],[CM1:17],[J21:722],[PRM:60476],[TLA:1],[CMM:295],[NEO:213],[30A:101])([MH3:51],[THB:169],[ONS:261],[DSK:290],[NEO:144],[CHK:172],[EMA:19],[M21:157],[CMM:936],[CMM:324],[C18:47],[SLD:1004],[CHK:10],[KHM:27],[C16:94],[PRM:79971],[AFR:26],[JUD:24])([UDS:1],[C18:140],[NEO:97],[NEO:14],[CHK:14],[CHK:116],[M21:68],[CMM:57],[TLE:139],[IMA:210],[WOE:219],[INV:49],[DMR:416])([CHK:213],[EMA:54],[M21:381],[FDN:57],[KLR:19],[C16:77])([TDC:207])
+LAYOUT SIDEBOARD:(1,1)(NONE,false,50)|([PRM:98059])

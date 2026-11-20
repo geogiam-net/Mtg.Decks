@@ -1,0 +1,33 @@
+4 [PD3:17] Exhume
+11 [KTK:259] Swamp
+3 [2ED:93] Animate Dead
+4 [VMA:136] Reanimate
+1 [C15:207] Verdant Force
+1 [CMD:174] Symbiotic Wurm
+4 [PD3:1] Putrid Imp
+1 [ME1:57] Animate Dead
+1 [C17:188] Phantom Nishoba
+1 [EMA:114] Visara the Dreadful
+2 [GVL:45] Twisted Abomination
+1 [MIR:325] Crystal Vein
+1 [MMQ:320] High Market
+1 [PD3:5] Crosis, the Purger
+1 [ONS:192] Butcher Orgg
+1 [TSB:37] Avatar of Woe
+4 [MD1:23] Duress
+4 [ODY:146] Last Rites
+1 [ODY:170] Zombie Infestation
+1 [BRB:53] Polluted Mire
+4 [PRM:43582] Polluted Delta
+4 [BLC:292] Barren Moor
+3 [ONS:127] Blackmail
+1 [INV:33] Reya Dawnbringer
+SB: 2 [PD3:18] Sickening Dreams
+SB: 3 [VIS:61] Funeral Charm
+SB: 1 [EMA:83] Cabal Therapy
+SB: 1 [TMP:107] Abandon Hope
+SB: 3 [CMD:74] Buried Alive
+SB: 1 [ONS:127] Blackmail
+SB: 4 [UDS:136] Powder Keg
+LAYOUT MAIN:(1,5)(NONE,false,50)|([KTK:259],[KTK:259],[KTK:259],[KTK:259],[KTK:259],[KTK:259],[KTK:259],[KTK:259],[KTK:259],[KTK:259],[KTK:259],[PRM:43582],[PRM:43582],[PRM:43582],[PRM:43582],[BLC:292],[BLC:292],[BLC:292],[BLC:292],[BRB:53],[MIR:325],[MMQ:320])([C15:207],[CMD:174],[C17:188],[EMA:114],[GVL:45],[GVL:45],[PD3:5],[ONS:192],[TSB:37],[INV:33])([PD3:1],[PD3:1],[PD3:1],[PD3:1],[ODY:170],[ODY:146],[ODY:146],[ODY:146],[ODY:146],[ONS:127],[ONS:127],[ONS:127])([PD3:17],[PD3:17],[PD3:17],[PD3:17],[2ED:93],[2ED:93],[ME1:57],[2ED:93],[VMA:136],[VMA:136],[VMA:136],[VMA:136])([MD1:23],[MD1:23],[MD1:23],[MD1:23])
+LAYOUT SIDEBOARD:(2,4)(NONE,false,50)|([VIS:61],[VIS:61],[VIS:61])([CMD:74],[CMD:74],[CMD:74])([TMP:107])()([ONS:127])([PD3:18],[PD3:18])([EMA:83])([UDS:136],[UDS:136],[UDS:136],[UDS:136])

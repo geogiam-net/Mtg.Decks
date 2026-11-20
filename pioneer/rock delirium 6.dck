@@ -1,0 +1,34 @@
+1 [10E:381] Forest
+4 [RAV:279] Overgrown Tomb
+1 [LRW:291] Swamp
+4 [EMN:184] Grim Flayer
+2 [AER:57] Fatal Push
+2 [OGW:171] Hissing Quagmire
+4 [IMA:110] Thoughtseize
+4 [SOI:233] Tireless Tracker
+4 [ISD:249] Woodland Cemetery
+2 [ELD:241] Castle Locthwain
+4 [CMA:143] Satyr Wayfinder
+3 [RTR:213] Deathrite Shaman
+1 [WAR:219] Storrev, Devkarin Lich
+1 [M19:104] Isareth the Awakener
+1 [ISD:96] Dead Weight
+4 [ELD:97] Murderous Rider
+2 [PD3:13] Duress
+4 [KHM:254] Darkbore Pathway
+1 [KLD:243] Blooming Marsh
+4 [DMU:248] Haunted Mire
+3 [ONE:108] Sheoldred's Edict
+2 [DMU:107] Sheoldred, the Apocalypse
+1 [KLD:146] Blossoming Defense
+1 [M21:204] Scavenging Ooze
+SB: 3 [GRN:84] Ritual of Soot
+SB: 2 [AER:57] Fatal Push
+SB: 2 [PD3:13] Duress
+SB: 2 [NEO:211] Tamiyo's Safekeeping
+SB: 2 [GRN:152] Assassin's Trophy
+SB: 2 [KLD:146] Blossoming Defense
+SB: 1 [MM3:146] Abrupt Decay
+SB: 1 [ONE:108] Sheoldred's Edict
+LAYOUT MAIN:(1,8)(NONE,false,50)|([RAV:279],[RAV:279],[RAV:279],[RAV:279],[DMU:248],[DMU:248],[DMU:248],[DMU:248])([OGW:171],[OGW:171],[ISD:249],[ISD:249],[ISD:249],[ISD:249],[KHM:254],[KHM:254],[KHM:254],[KHM:254],[KLD:243])([10E:381],[LRW:291],[ELD:241],[ELD:241])([IMA:110],[IMA:110],[IMA:110],[IMA:110],[PD3:13],[PD3:13])([ISD:96],[AER:57],[AER:57],[KLD:146],[ONE:108],[ONE:108],[ONE:108])([RTR:213],[RTR:213],[RTR:213],[EMN:184],[EMN:184],[EMN:184],[EMN:184],[CMA:143],[CMA:143],[CMA:143],[CMA:143],[M21:204])([SOI:233],[SOI:233],[SOI:233],[SOI:233],[M19:104],[ELD:97],[ELD:97],[ELD:97],[ELD:97])([WAR:219],[DMU:107],[DMU:107])
+LAYOUT SIDEBOARD:(2,4)(NONE,false,50)|([AER:57],[AER:57])([PD3:13],[PD3:13])([NEO:211],[NEO:211])([KLD:146],[KLD:146])([GRN:84],[GRN:84],[GRN:84])([ONE:108])([GRN:152],[GRN:152])([MM3:146])

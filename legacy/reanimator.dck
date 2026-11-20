@@ -1,0 +1,33 @@
+4 [ONS:313] Bloodstained Mire
+3 [PD3:17] Exhume
+4 [ODY:70] Careful Study
+4 [EMA:40] Brainstorm
+4 [PD3:14] Entomb
+4 [EMA:44] Daze
+1 [KTK:259] Swamp
+3 [2ED:93] Animate Dead
+3 [MM3:72] Griselbrand
+4 [EMA:49] Force of Will
+4 [TMP:294] Lotus Petal
+1 [KTK:256] Island
+1 [ZEN:13] Iona, Shield of Emeria
+2 [NPH:6] Chancellor of the Annex
+4 [VMA:323] Underground Sea
+4 [VMA:136] Reanimate
+2 [DKA:52] Thought Scour
+1 [MM2:16] Elesh Norn, Grand Cenobite
+4 [ONS:321] Polluted Delta
+2 [IMA:110] Thoughtseize
+1 [DGM:104] Sire of Insanity
+1 [VMA:293] Bayou
+SB: 2 [NEM:111] Reverent Silence
+SB: 2 [NEM:58] Massacre
+SB: 2 [RTR:231] Pithing Needle
+SB: 1 [EMN:85] Collective Brutality
+SB: 1 [M14:215] Ratchet Bomb
+SB: 1 [CMD:46] Flusterstorm
+SB: 1 [CMA:153] Terastodon
+SB: 4 [CN2:121] Show and Tell
+SB: 1 [DIS:34] Tidespout Tyrant
+LAYOUT MAIN:(1,8)(NONE,false,50)|([ONS:313],[ONS:313],[ONS:313],[ONS:313],[ONS:321],[ONS:321],[ONS:321],[ONS:321],[KTK:259],[KTK:256],[VMA:323],[VMA:323],[VMA:323],[VMA:293],[VMA:323])([TMP:294],[TMP:294],[TMP:294],[TMP:294])([2ED:93],[2ED:93],[2ED:93],[PD3:17],[PD3:17],[PD3:17],[VMA:136],[VMA:136],[VMA:136],[VMA:136])([PD3:14],[PD3:14],[PD3:14],[PD3:14],[ODY:70],[ODY:70],[ODY:70],[ODY:70],[DKA:52],[DKA:52])([EMA:44],[EMA:44],[EMA:44],[EMA:44],[EMA:49],[EMA:49],[EMA:49],[EMA:49])([IMA:110],[IMA:110])([EMA:40],[EMA:40],[EMA:40],[EMA:40])([NPH:6],[NPH:6],[MM2:16],[MM3:72],[MM3:72],[MM3:72],[DGM:104],[ZEN:13])
+LAYOUT SIDEBOARD:(3,3)(NONE,false,50)|([DIS:34])([EMN:85])([CMD:46])([CMA:153])([RTR:231],[RTR:231])([NEM:58],[NEM:58])([CN2:121],[CN2:121],[CN2:121],[CN2:121])([NEM:111],[NEM:111])([M14:215])

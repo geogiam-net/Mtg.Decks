@@ -1,0 +1,26 @@
+12 [10E:377] Mountain
+4 [V12:1] Ancient Tomb
+3 [M15:145] Goblin Rabblemaster
+4 [C21:53] Laelia, the Blade Reforged
+1 [NEO:141] Fable of the Mirror-Breaker
+3 [NEO:465] Fable of the Mirror-Breaker
+3 [MD1:25] Dismember
+4 [MH2:126] Fury
+2 [EXO:143] City of Traitors
+4 [2ED:162] Lightning Bolt
+2 [MB2:61] Simian Spirit Guide
+4 [TDM:127] Tersa Lightshatter
+4 [IMA:221] Mishra's Bauble
+3 [DSK:248] Ghost Vacuum
+1 [ME1:107] Pyroblast
+2 [VOC:141] Anje's Ravager
+1 [WC99:mlp330] Wasteland
+4 [MH2:475] Arid Mesa
+SB: 1 [WTH:154] Null Rod
+SB: 4 [30A:462] Red Elemental Blast
+SB: 2 [MM2:99] Surgical Extraction
+SB: 3 [BRO:335] Brotherhood's End
+SB: 4 [MM3:90] Blood Moon
+SB: 1 [DSK:248] Ghost Vacuum
+LAYOUT MAIN:(1,8)(NONE,false,50)|([V12:1],[V12:1],[V12:1],[V12:1],[EXO:143],[EXO:143],[10E:377],[10E:377],[10E:377],[10E:377],[10E:377],[10E:377],[10E:377],[10E:377],[10E:377],[10E:377],[10E:377],[10E:377],[WC99:mlp330],[MH2:475],[MH2:475],[MH2:475],[MH2:475])([C21:53],[C21:53],[C21:53],[C21:53],[NEO:141],[NEO:465],[NEO:465],[NEO:465],[M15:145],[M15:145],[M15:145],[TDM:127],[TDM:127],[TDM:127],[TDM:127],[VOC:141],[VOC:141])([MH2:126],[MH2:126],[MH2:126],[MH2:126])([MD1:25],[MD1:25],[MD1:25],[2ED:162],[2ED:162],[2ED:162],[2ED:162])([MB2:61],[MB2:61])([IMA:221],[IMA:221],[IMA:221],[IMA:221])([DSK:248],[DSK:248],[DSK:248])([ME1:107])
+LAYOUT SIDEBOARD:(2,4)(NONE,false,50)|([MM3:90],[MM3:90],[MM3:90],[MM3:90])([30A:462],[30A:462],[30A:462],[30A:462])()()([BRO:335],[BRO:335],[BRO:335])([WTH:154])([DSK:248])([MM2:99],[MM2:99])

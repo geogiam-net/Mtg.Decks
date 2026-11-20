@@ -1,0 +1,28 @@
+9 [DKM:44] Swamp
+4 [PRM:31475] Smother
+4 [WC01:ar131] Duress
+3 [TOR:69] Mesmeric Fiend
+4 [SCG:59] Carrion Feeder
+1 [ONS:327] Unholy Grotto
+4 [PLS:44] Lord of the Undead
+4 [LGN:86] Withered Wretch
+4 [TPR:84] Carnophage
+2 [HOP:40] Shepherd of Rot
+2 [ONS:164] Rotlung Reanimator
+4 [TMP:154] Sarcomancy
+4 [MPR:1] Wasteland
+3 [C14:135] Bad Moon
+4 [ONS:313] Bloodstained Mire
+4 [ONS:321] Polluted Delta
+SB: 2 [WC98:bs155sb] Phyrexian Furnace
+SB: 1 [VIS:61] Funeral Charm
+SB: 1 [TMP:130] Dread of Night
+SB: 3 [PRM:32527] Diabolic Edict
+SB: 1 [EXO:69] Oath of Ghouls
+SB: 1 [WC03:we62sb] Cabal Therapy
+SB: 1 [MMQ:170] Vendetta
+SB: 2 [ULG:51] Engineered Plague
+SB: 2 [2ED:111] Gloom
+SB: 1 [TOR:69] Mesmeric Fiend
+LAYOUT MAIN:(1,7)(NONE,false,50)|([DKM:44],[DKM:44],[DKM:44],[DKM:44],[DKM:44],[DKM:44],[DKM:44],[DKM:44],[DKM:44],[ONS:327],[MPR:1],[MPR:1],[MPR:1],[MPR:1],[ONS:313],[ONS:313],[ONS:313],[ONS:313],[ONS:321],[ONS:321],[ONS:321],[ONS:321])([SCG:59],[SCG:59],[SCG:59],[SCG:59],[TPR:84],[TPR:84],[TPR:84],[TPR:84],[TMP:154],[TMP:154],[TMP:154],[TMP:154])([TOR:69],[TOR:69],[TOR:69],[LGN:86],[LGN:86],[LGN:86],[LGN:86],[HOP:40],[HOP:40])([PLS:44],[PLS:44],[PLS:44],[PLS:44],[ONS:164],[ONS:164])([PRM:31475],[PRM:31475],[PRM:31475],[PRM:31475])([WC01:ar131],[WC01:ar131],[WC01:ar131],[WC01:ar131])([C14:135],[C14:135],[C14:135])
+LAYOUT SIDEBOARD:(3,4)(NONE,false,50)|([WC98:bs155sb],[WC98:bs155sb])([PRM:32527],[PRM:32527],[PRM:32527])([TMP:130])([TOR:69])([VIS:61])([2ED:111],[2ED:111])([EXO:69])()([WC03:we62sb])([MMQ:170])([ULG:51],[ULG:51])()

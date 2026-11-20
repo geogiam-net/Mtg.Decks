@@ -1,0 +1,100 @@
+1 [LEA:277] Badlands
+1 [RTR:238] Blood Crypt
+1 [ONS:321] Polluted Delta
+1 [MH3:360] Windswept Heath
+1 [PRM:36254] Bloodstained Mire
+1 [GNT:60] Plains
+1 [PRM:47979] Command Tower
+2 [CHK:298] Swamp
+2 [BRB:120] Mountain
+1 [MM3:249] Verdant Catacombs
+1 [MH3:220] Flooded Strand
+1 [RVR:285] Sacred Foundry
+1 [LEB:282] Scrubland
+1 [MIR:329] Rocky Tar Pit
+1 [C18:268] Mountain Valley
+1 [2XM:320] Graven Cairns
+1 [2XM:325] Rugged Prairie
+1 [C18:231] Akoum Refuge
+1 [OGW:168] Cinder Barrens
+1 [AKH:274] Stone Quarry
+1 [C17:250] Forsaken Sanctuary
+1 [M12:225] Dragonskull Summit
+1 [MD1:16] Isolated Chapel
+1 [ISD:238] Clifftop Retreat
+1 [DMC:236] Temple of Malice
+1 [BLC:344] Temple of Triumph
+1 [C21:325] Temple of Silence
+1 [DMU:247] Geothermal Bog
+1 [DMU:257] Sunlit Marsh
+1 [DMU:254] Sacred Peaks
+1 [C14:285] Bojuka Bog
+1 [CLB:916] Spinerock Knoll
+1 [CLB:907] Path of Ancestry
+1 [NCC:446] Vivid Meadow
+1 [PIP:277] Nomad Outpost
+1 [MH3:226] Shattered Landscape
+1 [KLD:246] Inspiring Vantage
+1 [MOC:443] Vault of the Archangel
+1 [STH:143] Volrath's Stronghold
+1 [BBD:110] Swords to Plowshares
+1 [MH1:205] Kaya's Guile
+1 [F04:11] Mother of Runes
+1 [EMA:4] Benevolent Bodyguard
+1 [C13:1] Act of Authority
+1 [BRO:14] Loran's Escape
+1 [C14:158] Read the Bones
+1 [ONC:142] Soul-Guide Lantern
+1 [H1R:3] Giver of Runes
+1 [CMD:253] Lightning Greaves
+1 [C15:130] Phyrexian Arena
+1 [DMC:115] Night's Whisper
+1 [ONC:95] Painful Truths
+1 [ICE:289] Fire Covenant
+1 [LTC:265] Anguished Unmaking
+1 [GPT:157] Godless Shrine
+1 [C20:80] Cataclysmic Gearhulk
+1 [NEO:13] Farewell
+1 [CMD:208] Malfegor
+1 [VMA:183] Rorix Bladewing
+1 [AFR:287] Icingdeath, Frost Tyrant
+1 [CLB:207] Wrathful Red Dragon
+1 [C18:24] Nesting Dragon
+1 [C21:107] Sunscorch Regent
+1 [C17:138] Hellkite Charger
+1 [CMM:207] Balefire Dragon
+1 [2ED:175] Shivan Dragon
+1 [PRM:32001] Ryusei, the Falling Star
+1 [ODY:296] Vampiric Dragon
+1 [SCG:88] Dragon Tyrant
+1 [CLB:790] Drakuseth, Maw of Flames
+1 [ZNR:348] Leyline Tyrant
+1 [DTK:102] Foul-Tongue Invocation
+1 [PM19:160s] Spit Flame
+1 [DTK:134] Draconic Roar
+1 [DRB:9] Kokusho, the Evening Star
+1 [STX:283] Velomachus Lorehold
+1 [NEO:134] Atsushi, the Blazing Sky
+1 [FRF:65] Crux of Fate
+1 [MIR:204] Zirilan of the Claw
+1 [C18:123] Flameblast Dragon
+1 [ARC:50] Two-Headed Dragon
+1 [CMD:216] Oros, the Avenger
+1 [DTK:154] Sarkhan's Triumph
+1 [LGN:103] Imperial Hellkite
+1 [J21:527] Thunderbreak Regent
+1 [C17:143] Tyrant's Familiar
+1 [MAT:67] Kolaghan Warmonger
+1 [DMU:314] Rivaz of the Claw
+1 [AFR:297] Adult Gold Dragon
+1 [CMA:84] Mana-Charged Dragon
+1 [ONE:108] Sheoldred's Edict
+1 [C17:167] Crackling Doom
+1 [CLB:298] Arcane Signet
+1 [MMA:23] Otherworldly Journey
+1 [HOP:107] Boros Signet
+1 [VOC:168] Sol Ring
+1 [ORI:131] Avaricious Dragon
+SB: 1 [CM1:9] Kaalia of the Vast
+LAYOUT MAIN:(1,9)(NONE,false,50)|([CMD:208],[VMA:183],[AFR:287],[CLB:207],[C18:24],[C21:107],[C17:138],[CMM:207],[2ED:175],[PRM:32001],[ODY:296],[SCG:88],[CLB:790],[ZNR:348],[DRB:9],[STX:283],[NEO:134],[C18:123],[ARC:50],[CMD:216],[LGN:103],[J21:527],[C17:143],[AFR:297],[CMA:84],[ORI:131])([MIR:204],[MAT:67],[DMU:314])([ICE:289],[LTC:265],[BBD:110],[MH1:205],[DTK:134],[PM19:160s],[DTK:102],[ONE:108],[C17:167])([PRM:36254],[PRM:47979],[CHK:298],[CHK:298],[BRB:120],[BRB:120],[MM3:249],[MH3:220],[CLB:916],[CLB:907],[NCC:446],[PIP:277],[LEA:277],[RTR:238],[ONS:321],[GPT:157],[KLD:246],[MH3:360],[GNT:60],[RVR:285],[LEB:282],[MIR:329],[C18:268],[2XM:320],[2XM:325],[C18:231],[OGW:168],[AKH:274],[C17:250],[M12:225],[MD1:16],[ISD:238],[DMC:236],[BLC:344],[C21:325],[DMU:247],[DMU:257],[DMU:254],[C14:285],[MH3:226],[MOC:443],[STH:143])([F04:11],[EMA:4],[BRO:14],[H1R:3],[MMA:23],[CMD:253])([C15:130],[DMC:115],[ONC:95],[C14:158],[DTK:154])([ONC:142],[C13:1])([NEO:13],[C20:80],[FRF:65])([CLB:298],[HOP:107],[VOC:168])
+LAYOUT SIDEBOARD:(1,1)(NONE,false,50)|([CM1:9])

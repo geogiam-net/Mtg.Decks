@@ -1,0 +1,23 @@
+4 [2ED:267] Nevinyrral's Disk
+16 [CMD:305] Island
+4 [STH:133] Ensnaring Bridge
+4 [30A:541] Howling Mine
+3 [DMR:399] Mishra's Factory
+4 [VMA:57] Brain Freeze
+1 [10E:119] Traumatize
+4 [F05:11] Counterspell
+1 [MMQ:113] War Tax
+3 [ALL:129] Shield Sphere
+4 [WTH:41] Mana Chains
+4 [ONS:73] Chain of Vapor
+4 [TMP:294] Lotus Petal
+2 [WC99:kb143a] City of Traitors
+2 [USG:296] Grafted Skullcap
+SB: 3 [WC03:dz89] Mana Leak
+SB: 4 [LEB:50] Blue Elemental Blast
+SB: 4 [VIS:49] Vision Charm
+SB: 1 [USG:87] Pendrell Flux
+SB: 2 [PRM:36146] Powder Keg
+SB: 1 [10E:119] Traumatize
+LAYOUT MAIN:(1,10)(NONE,false,50)|([CMD:305],[CMD:305],[CMD:305],[CMD:305],[CMD:305],[CMD:305],[CMD:305],[CMD:305],[CMD:305],[CMD:305],[CMD:305],[CMD:305],[CMD:305],[CMD:305],[CMD:305],[CMD:305],[DMR:399],[DMR:399],[DMR:399],[WC99:kb143a],[WC99:kb143a])([2ED:267],[2ED:267],[2ED:267],[2ED:267])([STH:133],[STH:133],[STH:133],[STH:133],[MMQ:113])([30A:541],[30A:541],[30A:541],[30A:541],[USG:296],[USG:296])([VMA:57],[VMA:57],[VMA:57],[VMA:57],[10E:119])([F05:11],[F05:11],[F05:11],[F05:11])([ALL:129],[ALL:129],[ALL:129])([WTH:41],[WTH:41],[WTH:41],[WTH:41])([ONS:73],[ONS:73],[ONS:73],[ONS:73])([TMP:294],[TMP:294],[TMP:294],[TMP:294])
+LAYOUT SIDEBOARD:(2,5)(NONE,false,50)|([USG:87])([LEB:50],[LEB:50],[LEB:50],[LEB:50])([VIS:49],[VIS:49],[VIS:49],[VIS:49])([10E:119])([WC03:dz89],[WC03:dz89],[WC03:dz89])([PRM:36146],[PRM:36146])()()()()

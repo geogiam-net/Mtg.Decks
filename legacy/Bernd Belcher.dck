@@ -1,0 +1,31 @@
+3 [TSP:152] Empty the Warrens
+4 [MRD:176] Goblin Charbelcher
+4 [MIR:307] Lion's Eye Diamond
+4 [JUD:83] Burning Wish
+4 [MRD:152] Chrome Mox
+4 [TMP:294] Lotus Petal
+4 [ME2:184] Tinder Wall
+4 [ALL:89] Elvish Spirit Guide
+4 [PLC:122] Simian Spirit Guide
+3 [SHM:211] Manamorphose
+4 [MMQ:255] Land Grant
+1 [LEB:283] Taiga
+4 [CSP:96] Rite of Flame
+3 [MRD:104] Seething Song
+2 [M11:153] Pyretic Ritual
+4 [CHK:163] Desperate Ritual
+4 [NPH:6] Chancellor of the Annex
+SB: 1 [TSP:152] Empty the Warrens
+SB: 1 [AVR:151] Reforge the Soul
+SB: 1 [P02:105] Goblin War Strike
+SB: 1 [SCG:75] Tendrils of Agony
+SB: 1 [TMP:151] Reanimate
+SB: 1 [ALL:26] Diminishing Returns
+SB: 4 [SCG:135] Xantid Swarm
+SB: 1 [CON:35] Telemin Performance
+SB: 1 [MMQ:62] Bribery
+SB: 1 [DIS:46] Infernal Tutor
+SB: 1 [GPT:75] Shattering Spree
+SB: 1 [POR:143] Pyroclasm
+LAYOUT MAIN:(1,7)(NONE,false,50)|([TSP:152],[TSP:152],[TSP:152],[MRD:176],[MRD:176],[MRD:176],[MRD:176],[JUD:83],[JUD:83],[JUD:83],[JUD:83],[NPH:6],[NPH:6],[NPH:6],[NPH:6])([MIR:307],[MIR:307],[MIR:307],[MIR:307],[MRD:152],[MRD:152],[MRD:152],[MRD:152],[TMP:294],[TMP:294],[TMP:294],[TMP:294])([ME2:184],[ME2:184],[ME2:184],[ME2:184],[LEB:283],[CSP:96],[CSP:96],[CSP:96],[CSP:96])([PLC:122],[PLC:122],[PLC:122],[PLC:122],[ALL:89],[ALL:89],[ALL:89],[ALL:89])([SHM:211],[SHM:211],[SHM:211],[MMQ:255],[MMQ:255],[MMQ:255],[MMQ:255])([MRD:104],[MRD:104],[MRD:104])([M11:153],[M11:153],[CHK:163],[CHK:163],[CHK:163],[CHK:163])
+LAYOUT SIDEBOARD:(1,4)(NONE,false,50)|([GPT:75],[P02:105],[SCG:135],[SCG:135],[SCG:135],[SCG:135])([POR:143])([CON:35],[MMQ:62],[ALL:26])([TSP:152],[AVR:151],[SCG:75],[TMP:151],[DIS:46])

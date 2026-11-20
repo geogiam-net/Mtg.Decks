@@ -1,0 +1,26 @@
+12 [10E:377] Mountain
+4 [V12:1] Ancient Tomb
+4 [C21:53] Laelia, the Blade Reforged
+1 [NEO:141] Fable of the Mirror-Breaker
+3 [NEO:465] Fable of the Mirror-Breaker
+2 [MD1:25] Dismember
+4 [MH2:126] Fury
+3 [2ED:162] Lightning Bolt
+4 [TDM:127] Tersa Lightshatter
+2 [VOC:141] Anje's Ravager
+4 [MH2:475] Arid Mesa
+4 [ALA:218] Relic of Progenitus
+2 [WC99:mlp330] Wasteland
+1 [UMA:237] Cavern of Souls
+3 [SLD:2410] Broadside Bombardiers
+4 [PLC:122] Simian Spirit Guide
+3 [TSR:175] Magus of the Moon
+1 [MM3:90] Blood Moon
+SB: 4 [30A:462] Red Elemental Blast
+SB: 3 [MM2:99] Surgical Extraction
+SB: 2 [BRO:335] Brotherhood's End
+SB: 3 [MM3:90] Blood Moon
+SB: 2 [MM2:8] Apostle's Blessing
+SB: 1 [ME1:107] Pyroblast
+LAYOUT MAIN:(1,9)(NONE,false,50)|([V12:1],[V12:1],[V12:1],[V12:1],[10E:377],[10E:377],[10E:377],[10E:377],[10E:377],[10E:377],[10E:377],[10E:377],[10E:377],[10E:377],[10E:377],[10E:377],[WC99:mlp330],[WC99:mlp330],[UMA:237],[MH2:475],[MH2:475],[MH2:475],[MH2:475])([C21:53],[C21:53],[C21:53],[C21:53],[NEO:141],[NEO:465],[NEO:465],[NEO:465],[TDM:127],[TDM:127],[TDM:127],[TDM:127])([MH2:126],[MH2:126],[MH2:126],[MH2:126])([MD1:25],[MD1:25],[2ED:162],[2ED:162],[2ED:162])([VOC:141],[VOC:141])([ALA:218],[ALA:218],[ALA:218],[ALA:218])([SLD:2410],[SLD:2410],[SLD:2410])([PLC:122],[PLC:122],[PLC:122],[PLC:122])([TSR:175],[TSR:175],[TSR:175],[MM3:90])
+LAYOUT SIDEBOARD:(2,3)(NONE,false,50)|([30A:462],[30A:462],[30A:462],[30A:462],[ME1:107])([MM2:8],[MM2:8])([MM3:90],[MM3:90],[MM3:90])([BRO:335],[BRO:335])([MM2:99],[MM2:99],[MM2:99])()

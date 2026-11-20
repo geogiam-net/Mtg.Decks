@@ -1,0 +1,24 @@
+4 [3ED:41] Swords to Plowshares
+3 [KLD:13] Fairgrounds Warden
+3 [ULG:14] Mother of Runes
+1 [BNG:5] Brimaz, King of Oreskos
+4 [M19:29] Militia Bugler
+2 [KLD:2] Aerial Responder
+4 [MOR:20] Preeminent Captain
+14 [POR:196] Plains
+4 [APC:9] Enlistment Officer
+3 [RTR:17] Precinct Captain
+4 [DKA:24] Thalia, Guardian of Thraben
+4 [AVR:226] Cavern of Souls
+4 [TMP:315] Ancient Tomb
+3 [MRD:152] Chrome Mox
+1 [MRD:150] Chalice of the Void
+2 [MD1:21] Relic of Progenitus
+SB: 2 [WTH:24] Serenity
+SB: 2 [ARC:4] Path to Exile
+SB: 3 [MRD:150] Chalice of the Void
+SB: 4 [PRM:40072] Surgical Extraction
+SB: 2 [MM2:8] Apostle's Blessing
+SB: 2 [MD1:21] Relic of Progenitus
+LAYOUT MAIN:(1,9)(NONE,false,50)|([ULG:14],[ULG:14],[ULG:14])([DKA:24],[DKA:24],[DKA:24],[DKA:24],[RTR:17],[RTR:17],[RTR:17])([KLD:13],[KLD:13],[KLD:13],[BNG:5],[KLD:2],[KLD:2],[MOR:20],[MOR:20],[MOR:20],[MOR:20])([APC:9],[APC:9],[APC:9],[APC:9],[M19:29],[M19:29],[M19:29],[M19:29])([3ED:41],[3ED:41],[3ED:41],[3ED:41])([MRD:152],[MRD:152],[MRD:152])([POR:196],[POR:196],[POR:196],[POR:196],[POR:196],[POR:196],[POR:196],[POR:196],[POR:196],[POR:196],[POR:196],[POR:196],[POR:196],[POR:196],[AVR:226],[AVR:226],[AVR:226],[AVR:226],[TMP:315],[TMP:315],[TMP:315],[TMP:315])([MD1:21],[MD1:21])([MRD:150])
+LAYOUT SIDEBOARD:(2,4)(NONE,false,50)|([ARC:4],[ARC:4])([PRM:40072],[PRM:40072],[PRM:40072],[PRM:40072])([MM2:8],[MM2:8])([MD1:21],[MD1:21])([MRD:150],[MRD:150],[MRD:150])([WTH:24],[WTH:24])()()

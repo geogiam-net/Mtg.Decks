@@ -1,0 +1,20 @@
+2 [RAV:302] Mountain
+13 [10E:383] Forest
+4 [A25:141] Lightning Bolt
+4 [KHM:261] Highland Forest
+4 [2XM:114] Abrade
+4 [CMM:211] Crimson Fleet Commodore
+4 [CLB:215] Avenging Hunter
+4 [DMU:260] Wooded Ridgeline
+4 [GPT:78] Tin Street Hooligan
+1 [ALL:72a] Gorilla Shaman
+4 [AFC:172] Utopia Sprawl
+4 [30A:470] Stone Rain
+4 [ME2:183] Thermokarst
+4 [TSP:207] Mwonvuli Acid-Moss
+SB: 3 [HOP:124] Relic of Progenitus
+SB: 4 [ISD:127] Ancient Grudge
+SB: 4 [CLB:165] Breath Weapon
+SB: 4 [GTC:225] Shattering Blow
+LAYOUT MAIN:(1,6)(NONE,false,50)|([10E:383],[10E:383],[10E:383],[10E:383],[10E:383],[10E:383],[10E:383],[10E:383],[10E:383],[10E:383],[10E:383],[10E:383],[10E:383],[RAV:302],[RAV:302],[KHM:261],[KHM:261],[KHM:261],[KHM:261],[DMU:260],[DMU:260],[DMU:260],[DMU:260])([A25:141],[A25:141],[A25:141],[A25:141],[2XM:114],[2XM:114],[2XM:114],[2XM:114])([AFC:172],[AFC:172],[AFC:172],[AFC:172])([CMM:211],[CMM:211],[CMM:211],[CMM:211],[CLB:215],[CLB:215],[CLB:215],[CLB:215])([GPT:78],[GPT:78],[GPT:78],[GPT:78],[ALL:72a])([ME2:183],[ME2:183],[ME2:183],[ME2:183],[30A:470],[30A:470],[30A:470],[30A:470],[TSP:207],[TSP:207],[TSP:207],[TSP:207])
+LAYOUT SIDEBOARD:(2,3)(NONE,false,50)|([HOP:124],[HOP:124],[HOP:124])([CLB:165],[CLB:165],[CLB:165],[CLB:165])()()([ISD:127],[ISD:127],[ISD:127],[ISD:127])([GTC:225],[GTC:225],[GTC:225],[GTC:225])

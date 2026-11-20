@@ -1,0 +1,31 @@
+9 [10E:377] Mountain
+4 [V12:1] Ancient Tomb
+3 [M15:145] Goblin Rabblemaster
+4 [C21:53] Laelia, the Blade Reforged
+1 [NEO:141] Fable of the Mirror-Breaker
+3 [NEO:465] Fable of the Mirror-Breaker
+2 [ZNR:354] Shatterskull Smashing
+3 [MD1:25] Dismember
+4 [MH2:126] Fury
+3 [EXO:143] City of Traitors
+1 [MM3:90] Blood Moon
+2 [MH3:248] Sundering Eruption
+3 [2ED:162] Lightning Bolt
+1 [CMR:659] Abrade
+4 [SLD:1151] Thought-Knot Seer
+1 [CMM:1056] Wastes
+1 [J22:809] Ash Barrens
+2 [MB2:61] Simian Spirit Guide
+1 [NEO:504] Sokenzan, Crucible of Defiance
+3 [TDM:127] Tersa Lightshatter
+3 [IMA:221] Mishra's Bauble
+3 [DRC:139] Soul-Guide Lantern
+SB: 1 [WTH:154] Null Rod
+SB: 4 [30A:462] Red Elemental Blast
+SB: 2 [MM2:99] Surgical Extraction
+SB: 3 [BRO:335] Brotherhood's End
+SB: 1 [MH3:209] Disruptor Flute
+SB: 3 [MM3:90] Blood Moon
+SB: 1 [IMA:138] Magus of the Moon
+LAYOUT MAIN:(1,7)(NONE,false,50)|([V12:1],[V12:1],[V12:1],[V12:1],[EXO:143],[EXO:143],[EXO:143],[ZNR:354],[ZNR:354],[MH3:248],[MH3:248],[NEO:504],[10E:377],[10E:377],[10E:377],[10E:377],[10E:377],[10E:377],[10E:377],[10E:377],[10E:377],[CMM:1056],[J22:809])([C21:53],[C21:53],[C21:53],[C21:53],[NEO:141],[NEO:465],[NEO:465],[NEO:465],[M15:145],[M15:145],[M15:145],[SLD:1151],[SLD:1151],[SLD:1151],[SLD:1151],[TDM:127],[TDM:127],[TDM:127])([MD1:25],[MD1:25],[MD1:25],[2ED:162],[2ED:162],[2ED:162],[CMR:659])([MH2:126],[MH2:126],[MH2:126],[MH2:126])([MM3:90])([MB2:61],[MB2:61])([IMA:221],[IMA:221],[IMA:221],[DRC:139],[DRC:139],[DRC:139])
+LAYOUT SIDEBOARD:(3,3)(NONE,false,50)|([MM2:99],[MM2:99])([30A:462],[30A:462],[30A:462],[30A:462])([MM3:90],[MM3:90],[MM3:90])([BRO:335],[BRO:335],[BRO:335])([WTH:154])([MH3:209])([IMA:138])()()

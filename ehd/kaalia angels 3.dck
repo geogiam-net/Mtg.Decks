@@ -1,0 +1,100 @@
+1 [LEA:277] Badlands
+1 [RTR:238] Blood Crypt
+1 [ONS:321] Polluted Delta
+1 [MH3:360] Windswept Heath
+1 [PRM:36254] Bloodstained Mire
+1 [A25:238] Fetid Heath
+2 [GNT:60] Plains
+1 [PRM:47979] Command Tower
+2 [CHK:298] Swamp
+1 [MM3:249] Verdant Catacombs
+1 [MH3:220] Flooded Strand
+1 [RVR:285] Sacred Foundry
+1 [LEB:282] Scrubland
+1 [MIR:329] Rocky Tar Pit
+1 [C18:268] Mountain Valley
+1 [2XM:320] Graven Cairns
+1 [C18:231] Akoum Refuge
+1 [OGW:168] Cinder Barrens
+1 [AKH:274] Stone Quarry
+1 [C17:250] Forsaken Sanctuary
+1 [M12:225] Dragonskull Summit
+1 [MD1:16] Isolated Chapel
+1 [ISD:238] Clifftop Retreat
+1 [DMC:236] Temple of Malice
+1 [BLC:344] Temple of Triumph
+1 [C21:325] Temple of Silence
+1 [DMU:247] Geothermal Bog
+1 [DMU:257] Sunlit Marsh
+1 [DMU:254] Sacred Peaks
+1 [C14:285] Bojuka Bog
+1 [CLB:916] Spinerock Knoll
+1 [CLB:907] Path of Ancestry
+1 [NCC:446] Vivid Meadow
+1 [PIP:277] Nomad Outpost
+1 [MH3:226] Shattered Landscape
+1 [KLD:246] Inspiring Vantage
+1 [MOC:443] Vault of the Archangel
+1 [STH:143] Volrath's Stronghold
+1 [C18:60] Adarkar Valkyrie
+1 [CMA:3] Angel of Finality
+1 [C15:58] Angel of Serenity
+1 [CMD:184] Basandra, Battle Seraph
+1 [TSB:1] Akroma, Angel of Wrath
+1 [M10:4] Baneslayer Angel
+1 [CMM:54] Sephara, Sky's Blade
+1 [EMA:17] Karmic Guide
+1 [NEM:3] Blinding Angel
+1 [CMM:338] Gisela, Blade of Goldnight
+1 [V17:10] Gisela, the Broken Blade
+1 [C20:102] Sunblast Angel
+1 [10E:35] Reya Dawnbringer
+1 [BFZ:22] Emeria Shepherd
+1 [PHEL:6] Avacyn, Angel of Hope
+1 [M15:3] Avacyn, Guardian Angel
+1 [JMP:119] Linvala, Keeper of Silence
+1 [UMA:196] Angel of Despair
+1 [JMP:85] Angel of the Dire Hour
+1 [PEMN:15s] Bruna, the Fading Light
+1 [ALA:6] Battlegrace Angel
+1 [DMR:13] Lyra Dawnbringer
+1 [ORI:273] Aegis Angel
+1 [CMA:194] Tariel, Reckoner of Souls
+1 [MKC:199] Anya, Merciless Angel
+1 [HA2:18] Platinum Angel
+1 [CMA:23] Shattered Angel
+1 [AKH:1] Angel of Sanctions
+1 [BBD:110] Swords to Plowshares
+1 [MH1:205] Kaya's Guile
+1 [MH1:37] Winds of Abandon
+1 [F04:11] Mother of Runes
+1 [EMA:4] Benevolent Bodyguard
+1 [C13:1] Act of Authority
+1 [BRO:14] Loran's Escape
+1 [C14:158] Read the Bones
+1 [H1R:3] Giver of Runes
+1 [CMD:253] Lightning Greaves
+1 [C15:130] Phyrexian Arena
+1 [DMC:115] Night's Whisper
+1 [ONC:95] Painful Truths
+1 [CMM:191] Toxic Deluge
+1 [ONE:108] Sheoldred's Edict
+1 [LTC:265] Anguished Unmaking
+1 [GPT:157] Godless Shrine
+1 [C20:80] Cataclysmic Gearhulk
+1 [NEO:13] Farewell
+1 [WC04:jn2] Akroma's Vengeance
+1 [M11:4] Angelic Arbiter
+1 [C17:167] Crackling Doom
+1 [WOC:149] Sol Ring
+1 [DMC:177] Arcane Signet
+1 [WOE:33] Stroke of Midnight
+1 [CMA:223] Orzhov Signet
+1 [PELD:241p] Castle Locthwain
+1 [PTK:67] Ambition's Cost
+1 [2ED:46] Wrath of God
+1 [KLD:15] Fumigate
+1 [HOP:107] Boros Signet
+SB: 1 [CM1:9] Kaalia of the Vast
+LAYOUT MAIN:(1,6)(NONE,false,50)|([C18:60],[M11:4],[10E:35],[BFZ:22],[PHEL:6],[M15:3],[JMP:119],[UMA:196],[JMP:85],[PEMN:15s],[ALA:6],[DMR:13],[ORI:273],[CMA:194],[MKC:199],[HA2:18],[CMA:23],[AKH:1],[CMA:3],[C15:58],[CMD:184],[TSB:1],[M10:4],[CMM:54],[EMA:17],[NEM:3],[CMM:338],[V17:10],[C20:102])([PRM:36254],[PRM:47979],[CHK:298],[CHK:298],[MM3:249],[MH3:220],[CLB:916],[CLB:907],[NCC:446],[PIP:277],[LEA:277],[RTR:238],[ONS:321],[GPT:157],[KLD:246],[MH3:360],[A25:238],[GNT:60],[GNT:60],[RVR:285],[LEB:282],[MIR:329],[C18:268],[2XM:320],[C18:231],[OGW:168],[AKH:274],[C17:250],[M12:225],[MD1:16],[ISD:238],[DMC:236],[BLC:344],[C21:325],[DMU:247],[DMU:257],[DMU:254],[C14:285],[MH3:226],[MOC:443],[STH:143],[PELD:241p])([F04:11],[EMA:4],[BRO:14],[H1R:3],[CMD:253])([C15:130],[DMC:115],[ONC:95],[C14:158],[PTK:67])([WOC:149],[DMC:177],[CMA:223],[HOP:107])([NEO:13],[WC04:jn2],[C20:80],[BBD:110],[MH1:205],[MH1:37],[C13:1],[CMM:191],[ONE:108],[LTC:265],[C17:167],[WOE:33],[2ED:46],[KLD:15])
+LAYOUT SIDEBOARD:(1,1)(NONE,false,50)|([CM1:9])

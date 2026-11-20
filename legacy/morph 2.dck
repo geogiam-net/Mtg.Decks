@@ -1,0 +1,31 @@
+1 [KTK:265] Mountain
+2 [RAV:303] Forest
+1 [J22:103] Island
+3 [MH2:478] Scalding Tarn
+3 [EXP:25] Misty Rainforest
+3 [ONS:330] Wooded Foothills
+3 [ME4:253] Taiga
+4 [ME3:213] Tropical Island
+4 [LGN:111] Skirk Alarmist
+4 [KTK:178] Icefeather Aven
+4 [CON:87] Noble Hierarch
+4 [JVC:4] Voidmage Apprentice
+4 [ALL:28] Force of Will
+4 [KTK:196] Sagu Mauler
+1 [SOI:61] Essence Flux
+4 [C19:8] Kadena's Silencer
+2 [MD1:25] Dismember
+3 [SLD:92] Birds of Paradise
+4 [C19:160] Deathmist Raptor
+1 [MB1:1001] Lightning Bolt
+1 [C19:174] Nantuko Vigilante
+SB: 4 [PRM:40072] Surgical Extraction
+SB: 3 [C19:174] Nantuko Vigilante
+SB: 1 [MB1:1001] Lightning Bolt
+SB: 3 [SOI:61] Essence Flux
+SB: 1 [M20:198] Veil of Summer
+SB: 1 [PZ1:26] Flusterstorm
+SB: 1 [MD1:25] Dismember
+SB: 1 [C19:102] Willbender
+LAYOUT MAIN:(1,11)(NONE,false,50)|([KTK:265],[RAV:303],[RAV:303],[J22:103],[ME3:213],[ME3:213],[ME3:213],[ME3:213],[ME4:253],[ME4:253],[ME4:253])([MH2:478],[MH2:478],[MH2:478],[EXP:25],[EXP:25],[EXP:25],[ONS:330],[ONS:330],[ONS:330])([CON:87],[CON:87],[CON:87],[CON:87],[SLD:92],[SLD:92],[SLD:92])([LGN:111],[LGN:111],[LGN:111],[LGN:111])([KTK:178],[KTK:178],[KTK:178],[KTK:178])([C19:160],[C19:160],[C19:160],[C19:160])([JVC:4],[JVC:4],[JVC:4],[JVC:4],[C19:8],[C19:8],[C19:8],[C19:8])([ALL:28],[ALL:28],[ALL:28],[ALL:28])([KTK:196],[KTK:196],[KTK:196],[KTK:196])([MD1:25],[MD1:25],[MB1:1001],[SOI:61])([C19:174])
+LAYOUT SIDEBOARD:(1,7)(NONE,false,50)|([PRM:40072],[PRM:40072],[PRM:40072],[PRM:40072])([C19:174],[C19:174],[C19:174])([MB1:1001],[MD1:25])([SOI:61],[SOI:61],[SOI:61])([M20:198])([PZ1:26])([C19:102])

@@ -1,0 +1,43 @@
+4 [3ED:161] Kird Ape
+4 [PTC:gb208] Lightning Bolt
+3 [LEG:137] Chain Lightning
+1 [2ED:211] Llanowar Elves
+1 [3ED:185] Wheel of Fortune
+2 [LEG:207] Sylvan Library
+4 [CHR:64] Erhnam Djinn
+1 [SUM:201] Grizzly Bears
+4 [2ED:297] Mountain
+3 [2ED:298] Mountain
+4 [SUM:287] Taiga
+4 [3ED:304] Forest
+3 [3ED:305] Forest
+1 [2ED:149] Fire Elemental
+1 [2ED:145] Earth Elemental
+4 [3ED:193] Elvish Archers
+1 [2ED:166] Orcish Artillery
+1 [2ED:171] Roc of Kher Ridges
+1 [3ED:143] Dragon Whelp
+1 [LEG:305] Pendelhaven
+1 [LEG:302] Hammerheim
+1 [3ED:274] Sol Ring
+1 [3ED:230] Wild Growth
+2 [3ED:199] Giant Growth
+1 [2ED:181] Uthden Troll
+1 [2ED:158] Hill Giant
+1 [2ED:177] Stone Giant
+1 [3ED:200] Giant Spider
+1 [ATQ:82a] Strip Mine
+1 [2ED:150] Fireball
+1 [WC98:bs112a] City of Brass
+1 [DRK:117] Maze of Ith
+SB: 4 [2ED:170] Red Elemental Blast
+SB: 3 [3ED:175] Shatter
+SB: 1 [2ED:215] Regrowth
+SB: 2 [3ED:221] Tranquility
+SB: 1 [3ED:267] Nevinyrral's Disk
+SB: 1 [3ED:195] Fog
+SB: 1 [30A:494] Ice Storm
+SB: 1 [2ED:201] Hurricane
+SB: 1 [2ED:147] Earthquake
+LAYOUT MAIN:(1,5)(NONE,false,50)|([3ED:161],[3ED:161],[3ED:161],[3ED:161],[2ED:211],[CHR:64],[CHR:64],[CHR:64],[CHR:64],[SUM:201],[2ED:149],[2ED:145],[3ED:193],[3ED:193],[3ED:193],[3ED:193],[2ED:166],[2ED:171],[3ED:143],[2ED:181],[2ED:158],[2ED:177],[3ED:200])([PTC:gb208],[PTC:gb208],[PTC:gb208],[PTC:gb208],[LEG:137],[LEG:137],[LEG:137],[3ED:199],[3ED:199],[2ED:150])([3ED:185],[LEG:207],[LEG:207],[3ED:230],[3ED:274])([2ED:297],[2ED:297],[2ED:297],[2ED:297],[2ED:298],[2ED:298],[2ED:298],[3ED:304],[3ED:304],[3ED:304],[3ED:304],[3ED:305],[3ED:305],[3ED:305],[ATQ:82a],[WC98:bs112a])([SUM:287],[SUM:287],[SUM:287],[SUM:287],[LEG:305],[LEG:302],[DRK:117])
+LAYOUT SIDEBOARD:(3,4)(NONE,false,50)|([2ED:170],[2ED:170],[2ED:170],[2ED:170])([3ED:175],[3ED:175],[3ED:175])([2ED:215])([3ED:267])([2ED:201])([30A:494])([3ED:195])([3ED:221],[3ED:221])([2ED:147])()()()

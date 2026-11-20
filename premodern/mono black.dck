@@ -1,0 +1,26 @@
+3 [APC:47] Phyrexian Arena
+4 [ITP:19] Dark Ritual
+20 [DKM:44] Swamp
+4 [TOR:74] Nantuko Shade
+4 [3ED:115] Hypnotic Specter
+1 [C16:106] Bane of the Living
+4 [F06:7] Chainer's Edict
+1 [VMA:146] Visara the Dreadful
+2 [TOR:67] Laquatus's Champion
+4 [PRM:31475] Smother
+2 [7ED:124] Corrupt
+3 [WC01:ar131] Duress
+1 [ONS:153] Grinning Demon
+4 [DMR:84] Faceless Butcher
+1 [DVD:31] Abyssal Gatekeeper
+3 [TD0:A123] Barren Moor
+SB: 3 [PTC:pp338] Nevinyrral's Disk
+SB: 1 [USG:149] Planar Void
+SB: 2 [WC99:js136a] Powder Keg
+SB: 1 [7ED:124] Corrupt
+SB: 2 [DVD:31] Abyssal Gatekeeper
+SB: 2 [ONS:127] Blackmail
+SB: 3 [WC98:bs155sb] Phyrexian Furnace
+SB: 1 [WC01:ar131] Duress
+LAYOUT MAIN:(1,9)(NONE,false,50)|([DKM:44],[DKM:44],[DKM:44],[DKM:44],[DKM:44],[DKM:44],[DKM:44],[DKM:44],[DKM:44],[DKM:44],[DKM:44],[DKM:44],[DKM:44],[DKM:44],[DKM:44],[DKM:44],[DKM:44],[DKM:44],[DKM:44],[DKM:44],[TD0:A123],[TD0:A123],[TD0:A123])([TOR:74],[TOR:74],[TOR:74],[TOR:74],[DVD:31])([3ED:115],[3ED:115],[3ED:115],[3ED:115])([C16:106],[ONS:153],[DMR:84],[DMR:84],[DMR:84],[DMR:84])([VMA:146],[TOR:67],[TOR:67],[7ED:124],[7ED:124])([PRM:31475],[PRM:31475],[PRM:31475],[PRM:31475],[F06:7],[F06:7],[F06:7],[F06:7])([APC:47],[APC:47],[APC:47])([ITP:19],[ITP:19],[ITP:19],[ITP:19])([WC01:ar131],[WC01:ar131],[WC01:ar131])
+LAYOUT SIDEBOARD:(2,5)(NONE,false,50)|([WC99:js136a],[WC99:js136a])([ONS:127],[ONS:127])([PTC:pp338],[PTC:pp338],[PTC:pp338])([USG:149])([WC98:bs155sb],[WC98:bs155sb],[WC98:bs155sb])([WC01:ar131])([7ED:124])([DVD:31],[DVD:31])()()

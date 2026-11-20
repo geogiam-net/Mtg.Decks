@@ -1,0 +1,32 @@
+3 [10E:377] Mountain
+4 [V12:1] Ancient Tomb
+4 [C21:53] Laelia, the Blade Reforged
+1 [NEO:141] Fable of the Mirror-Breaker
+3 [NEO:465] Fable of the Mirror-Breaker
+1 [MD1:25] Dismember
+4 [MH2:126] Fury
+4 [2ED:162] Lightning Bolt
+4 [THS:107] Thoughtseize
+4 [MH3:216] Bloodstained Mire
+1 [BFZ:261a] Swamp
+4 [LEA:277] Badlands
+2 [MH3:467] Wooded Foothills
+2 [SLU:3] Verdant Catacombs
+3 [LTR:103] Orcish Bowmasters
+3 [TDM:127] Tersa Lightshatter
+1 [ONE:108] Sheoldred's Edict
+3 [DSK:248] Ghost Vacuum
+4 [BRR:97] Mishra's Bauble
+1 [WC98:rb330sb] Wasteland
+4 [MH2:121] Dragon's Rage Channeler
+1 [MM3:90] Blood Moon
+1 [MKM:266] Raucous Theater
+1 [MID:104] Graveyard Trespasser
+SB: 2 [WTH:154] Null Rod
+SB: 4 [30A:462] Red Elemental Blast
+SB: 2 [MM2:99] Surgical Extraction
+SB: 3 [BRO:335] Brotherhood's End
+SB: 3 [MM3:90] Blood Moon
+SB: 1 [ONE:108] Sheoldred's Edict
+LAYOUT MAIN:(1,7)(NONE,false,50)|([V12:1],[V12:1],[V12:1],[V12:1],[10E:377],[10E:377],[10E:377],[BFZ:261a],[MKM:266],[LEA:277],[LEA:277],[LEA:277],[LEA:277],[MH3:216],[MH3:216],[MH3:216],[MH3:216],[MH3:467],[MH3:467],[SLU:3],[SLU:3],[WC98:rb330sb])([C21:53],[C21:53],[C21:53],[C21:53],[NEO:141],[NEO:465],[NEO:465],[NEO:465],[LTR:103],[LTR:103],[LTR:103],[TDM:127],[TDM:127],[TDM:127],[MH2:121],[MH2:121],[MH2:121],[MH2:121],[MID:104])([MH2:126],[MH2:126],[MH2:126],[MH2:126])([THS:107],[THS:107],[THS:107],[THS:107],[DSK:248],[DSK:248],[DSK:248])([BRR:97],[BRR:97],[BRR:97],[BRR:97])([MD1:25],[2ED:162],[2ED:162],[2ED:162],[2ED:162],[ONE:108])([MM3:90])
+LAYOUT SIDEBOARD:(2,3)(NONE,false,50)|([MM2:99],[MM2:99])([30A:462],[30A:462],[30A:462],[30A:462])([MM3:90],[MM3:90],[MM3:90])([BRO:335],[BRO:335],[BRO:335])([WTH:154],[WTH:154])([ONE:108])

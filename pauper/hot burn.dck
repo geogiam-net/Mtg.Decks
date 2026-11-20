@@ -1,0 +1,18 @@
+16 [MKM:275] Mountain
+4 [SLD:85] Lightning Bolt
+4 [C13:289] Forgotten Cave
+4 [DMR:113] Chain Lightning
+4 [P11:5] Searing Blaze
+4 [DMU:433] Lightning Strike
+4 [TSR:347] Lava Spike
+4 [2X2:122] Rift Bolt
+4 [PRM:43598] Fireblast
+4 [MM3:100] Magma Jet
+4 [E01:56] Searing Spear
+4 [S99:123] Volcanic Hammer
+SB: 4 [PTC:gb218sb] Red Elemental Blast
+SB: 3 [WC97:jk262sb] Pyroblast
+SB: 4 [BRC:157] Relic of Progenitus
+SB: 4 [SHM:107] Smash to Smithereens
+LAYOUT MAIN:(1,5)(NONE,false,50)|([MKM:275],[MKM:275],[MKM:275],[MKM:275],[MKM:275],[MKM:275],[MKM:275],[MKM:275],[MKM:275],[MKM:275],[MKM:275],[MKM:275],[MKM:275],[MKM:275],[MKM:275],[MKM:275],[C13:289],[C13:289],[C13:289],[C13:289])([SLD:85],[SLD:85],[SLD:85],[SLD:85],[DMR:113],[DMR:113],[DMR:113],[DMR:113],[TSR:347],[TSR:347],[TSR:347],[TSR:347],[2X2:122],[2X2:122],[2X2:122],[2X2:122])([DMU:433],[DMU:433],[DMU:433],[DMU:433],[MM3:100],[MM3:100],[MM3:100],[MM3:100],[E01:56],[E01:56],[E01:56],[E01:56],[S99:123],[S99:123],[S99:123],[S99:123])([P11:5],[P11:5],[P11:5],[P11:5])([PRM:43598],[PRM:43598],[PRM:43598],[PRM:43598])
+LAYOUT SIDEBOARD:(1,4)(NONE,false,50)|([PTC:gb218sb],[PTC:gb218sb],[PTC:gb218sb],[PTC:gb218sb])([WC97:jk262sb],[WC97:jk262sb],[WC97:jk262sb])([BRC:157],[BRC:157],[BRC:157],[BRC:157])([SHM:107],[SHM:107],[SHM:107],[SHM:107])

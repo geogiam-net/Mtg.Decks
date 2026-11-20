@@ -1,0 +1,26 @@
+4 [PD3:17] Exhume
+15 [KTK:259] Swamp
+3 [2ED:93] Animate Dead
+4 [VMA:136] Reanimate
+1 [C15:207] Verdant Force
+1 [CMD:174] Symbiotic Wurm
+4 [PD3:1] Putrid Imp
+2 [PD3:18] Sickening Dreams
+1 [ME1:57] Animate Dead
+3 [C17:188] Phantom Nishoba
+1 [EMA:114] Visara the Dreadful
+3 [10E:149] Hidden Horror
+4 [C18:235] Barren Moor
+3 [MD1:23] Duress
+4 [GVL:45] Twisted Abomination
+1 [10E:35] Reya Dawnbringer
+2 [JUD:62] Cabal Therapy
+4 [MIR:116] Dark Ritual
+SB: 1 [MD1:23] Duress
+SB: 2 [30A:560] Nevinyrral's Disk
+SB: 3 [WC03:pk170] Smother
+SB: 4 [9ED:152] Phyrexian Arena
+SB: 4 [UDS:136] Powder Keg
+SB: 1 [PD3:18] Sickening Dreams
+LAYOUT MAIN:(1,6)(NONE,false,50)|([KTK:259],[KTK:259],[KTK:259],[KTK:259],[KTK:259],[KTK:259],[KTK:259],[KTK:259],[KTK:259],[KTK:259],[KTK:259],[KTK:259],[KTK:259],[KTK:259],[KTK:259],[C18:235],[C18:235],[C18:235],[C18:235])([MIR:116],[MIR:116],[MIR:116],[MIR:116])([10E:35],[C15:207],[CMD:174],[C17:188],[C17:188],[C17:188],[EMA:114],[GVL:45],[GVL:45],[GVL:45],[GVL:45])([PD3:18],[PD3:18],[PD3:1],[PD3:1],[PD3:1],[PD3:1],[10E:149],[10E:149],[10E:149])([PD3:17],[PD3:17],[PD3:17],[PD3:17],[2ED:93],[2ED:93],[ME1:57],[2ED:93],[VMA:136],[VMA:136],[VMA:136],[VMA:136])([MD1:23],[MD1:23],[MD1:23],[JUD:62],[JUD:62])
+LAYOUT SIDEBOARD:(2,4)(NONE,false,50)|([30A:560],[30A:560])([MD1:23])([9ED:152],[9ED:152],[9ED:152],[9ED:152])([UDS:136],[UDS:136],[UDS:136],[UDS:136])()([PD3:18])([WC03:pk170],[WC03:pk170],[WC03:pk170])()

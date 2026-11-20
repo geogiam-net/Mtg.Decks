@@ -1,0 +1,30 @@
+6 [USG:350] Forest
+4 [APC:143] Yavimaya Coast
+4 [PAL99:3] Island
+4 [TOR:24] Aquamoeba
+4 [UMA:47] Circular Logic
+4 [UMA:194] Wild Mongrel
+4 [GVL:2] Basking Rootwalla
+3 [HA3:22] Roar of the Wurm
+1 [VMA:102] Waterfront Bouncer
+4 [TOR:120] Arrogant Wurm
+2 [LEG:207] Sylvan Library
+2 [JUD:54] Wonder
+2 [NEM:42] Seal of Removal
+3 [APC:101] Gaea's Skyfolk
+1 [TPR:58] Mana Leak
+3 [MH3:436] Flooded Strand
+2 [ZNE:4] Wooded Foothills
+3 [SLD:1675b] Birds of Paradise
+3 [10E:92] Merfolk Looter
+1 [WC98:bs155sb] Phyrexian Furnace
+SB: 1 [NEM:42] Seal of Removal
+SB: 4 [ONS:275] Naturalize
+SB: 2 [DRK:112] Tormod's Crypt
+SB: 1 [WC98:bs155sb] Phyrexian Furnace
+SB: 1 [INV:317] Tsabo's Web
+SB: 3 [PRM:36146] Powder Keg
+SB: 2 [UMA:46] Back to Basics
+SB: 1 [TPR:58] Mana Leak
+LAYOUT MAIN:(1,10)(NONE,false,50)|([PAL99:3],[PAL99:3],[PAL99:3],[PAL99:3],[MH3:436],[MH3:436],[MH3:436])([USG:350],[USG:350],[USG:350],[USG:350],[USG:350],[USG:350],[ZNE:4],[ZNE:4])([APC:143],[APC:143],[APC:143],[APC:143],[SLD:1675b],[SLD:1675b],[SLD:1675b])([GVL:2],[GVL:2],[GVL:2],[GVL:2])([TOR:24],[TOR:24],[TOR:24],[TOR:24],[UMA:194],[UMA:194],[UMA:194],[UMA:194],[VMA:102],[JUD:54],[JUD:54],[10E:92],[10E:92],[10E:92])([UMA:47],[UMA:47],[UMA:47],[UMA:47],[TPR:58])([NEM:42],[NEM:42],[WC98:bs155sb])([HA3:22],[HA3:22],[HA3:22],[TOR:120],[TOR:120],[TOR:120],[TOR:120])([LEG:207],[LEG:207])([APC:101],[APC:101],[APC:101])
+LAYOUT SIDEBOARD:(3,3)(NONE,false,50)|([WC98:bs155sb])([NEM:42])([PRM:36146],[PRM:36146],[PRM:36146])([TPR:58])([ONS:275],[ONS:275],[ONS:275],[ONS:275])([DRK:112],[DRK:112])([UMA:46],[UMA:46])([INV:317])()

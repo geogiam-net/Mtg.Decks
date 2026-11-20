@@ -1,0 +1,30 @@
+4 [10E:377] Mountain
+4 [V12:1] Ancient Tomb
+4 [M15:145] Goblin Rabblemaster
+4 [C21:53] Laelia, the Blade Reforged
+1 [NEO:141] Fable of the Mirror-Breaker
+3 [NEO:465] Fable of the Mirror-Breaker
+3 [MD1:25] Dismember
+4 [MH2:126] Fury
+3 [EXO:143] City of Traitors
+3 [MM3:90] Blood Moon
+2 [2ED:162] Lightning Bolt
+2 [FUT:101] Magus of the Moon
+3 [MD1:21] Relic of Progenitus
+3 [VOC:141] Anje's Ravager
+1 [CMR:659] Abrade
+4 [THS:107] Thoughtseize
+3 [KTK:239] Polluted Delta
+4 [MH3:216] Bloodstained Mire
+1 [BFZ:261a] Swamp
+4 [LEA:277] Badlands
+1 [DMR:303] Duress
+SB: 1 [WTH:154] Null Rod
+SB: 3 [30A:462] Red Elemental Blast
+SB: 3 [MM2:99] Surgical Extraction
+SB: 2 [BRO:335] Brotherhood's End
+SB: 1 [FUT:101] Magus of the Moon
+SB: 1 [MH3:209] Disruptor Flute
+SB: 4 [PRM:69993] Chalice of the Void
+LAYOUT MAIN:(1,7)(NONE,false,50)|([V12:1],[V12:1],[V12:1],[V12:1],[EXO:143],[EXO:143],[EXO:143],[10E:377],[10E:377],[10E:377],[10E:377],[LEA:277],[LEA:277],[LEA:277],[LEA:277],[BFZ:261a],[KTK:239],[KTK:239],[KTK:239],[MH3:216],[MH3:216],[MH3:216],[MH3:216])([C21:53],[C21:53],[C21:53],[C21:53],[NEO:141],[NEO:465],[NEO:465],[NEO:465],[M15:145],[M15:145],[M15:145],[M15:145],[VOC:141],[VOC:141],[VOC:141])([MD1:25],[MD1:25],[MD1:25],[2ED:162],[2ED:162],[CMR:659])([MH2:126],[MH2:126],[MH2:126],[MH2:126])([MM3:90],[MM3:90],[MM3:90],[FUT:101],[FUT:101])([MD1:21],[MD1:21],[MD1:21])([THS:107],[THS:107],[THS:107],[THS:107],[DMR:303])
+LAYOUT SIDEBOARD:(2,4)(NONE,false,50)|([MM2:99],[MM2:99],[MM2:99])([30A:462],[30A:462],[30A:462])([PRM:69993],[PRM:69993],[PRM:69993],[PRM:69993])([FUT:101])([BRO:335],[BRO:335])([WTH:154])([MH3:209])()

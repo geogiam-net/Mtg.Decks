@@ -1,0 +1,29 @@
+2 [10E:377] Mountain
+1 [NEO:141] Fable of the Mirror-Breaker
+3 [NEO:465] Fable of the Mirror-Breaker
+4 [THS:107] Thoughtseize
+4 [MH3:216] Bloodstained Mire
+2 [BFZ:261a] Swamp
+4 [LEA:277] Badlands
+2 [MH3:467] Wooded Foothills
+3 [SLU:3] Verdant Catacombs
+4 [TDM:127] Tersa Lightshatter
+1 [MKM:266] Raucous Theater
+4 [MB2:56] Dragon's Rage Channeler
+2 [M3C:197] Archon of Cruelty
+3 [ONE:196] Atraxa, Grand Unifier
+4 [TPR:112] Reanimate
+3 [RTR:238] Blood Crypt
+2 [SIR:103] Collective Brutality
+4 [DMR:82] Entomb
+2 [VMA:104] Animate Dead
+4 [PD3:13] Duress
+1 [WC04:ap152] Chrome Mox
+3 [CSP:138] Mishra's Bauble
+SB: 2 [WTH:154] Null Rod
+SB: 4 [30A:462] Red Elemental Blast
+SB: 3 [MM2:99] Surgical Extraction
+SB: 3 [BRO:335] Brotherhood's End
+SB: 3 [MM3:90] Blood Moon
+LAYOUT MAIN:(1,7)(NONE,false,50)|([10E:377],[10E:377],[RTR:238],[RTR:238],[RTR:238],[BFZ:261a],[BFZ:261a],[MKM:266],[LEA:277],[LEA:277],[LEA:277],[LEA:277],[MH3:216],[MH3:216],[MH3:216],[MH3:216],[MH3:467],[MH3:467],[SLU:3],[SLU:3],[SLU:3],[WC04:ap152])([NEO:141],[NEO:465],[NEO:465],[NEO:465],[TDM:127],[TDM:127],[TDM:127],[TDM:127],[MB2:56],[MB2:56],[MB2:56],[MB2:56])([THS:107],[THS:107],[THS:107],[THS:107],[PD3:13],[PD3:13],[PD3:13],[PD3:13])([M3C:197],[M3C:197],[ONE:196],[ONE:196],[ONE:196],[DMR:82],[DMR:82],[DMR:82],[DMR:82])([TPR:112],[TPR:112],[TPR:112],[TPR:112],[VMA:104],[VMA:104])([SIR:103],[SIR:103])([CSP:138],[CSP:138],[CSP:138])
+LAYOUT SIDEBOARD:(2,3)(NONE,false,50)|([MM2:99],[MM2:99],[MM2:99])([30A:462],[30A:462],[30A:462],[30A:462])([MM3:90],[MM3:90],[MM3:90])([BRO:335],[BRO:335],[BRO:335])([WTH:154],[WTH:154])()

@@ -1,0 +1,29 @@
+1 [10E:377] Mountain
+4 [V12:1] Ancient Tomb
+4 [MD1:25] Dismember
+4 [SLD:1151] Thought-Knot Seer
+1 [CMM:1056] Wastes
+3 [J22:809] Ash Barrens
+4 [MH3:507] Glaring Fleshraker
+1 [WWK:136] Eye of Ugin
+4 [CMM:992] Eldrazi Temple
+3 [V09:7] Lotus Petal
+1 [KTK:255] Island
+1 [KTK:267] Forest
+4 [MH3:117] Eldrazi Linebreaker
+4 [UMA:237] Cavern of Souls
+4 [MH3:17] Wastescape Battlemage
+4 [CMM:1030] Secluded Courtyard
+4 [CMM:806] Matter Reshaper
+4 [MH3:209] Disruptor Flute
+1 [SNC:246] Unlicensed Hearse
+1 [DSK:248] Ghost Vacuum
+3 [POGW:7s] Reality Smasher
+1 [OGW:12] Warping Wail
+SB: 3 [WTH:154] Null Rod
+SB: 4 [MM2:99] Surgical Extraction
+SB: 4 [EMA:248] Wasteland
+SB: 1 [DKA:149] Grafdigger's Cage
+SB: 3 [SOM:196] Ratchet Bomb
+LAYOUT MAIN:(1,7)(NONE,false,50)|([V12:1],[V12:1],[V12:1],[V12:1],[WWK:136],[CMM:992],[CMM:992],[CMM:992],[CMM:992],[KTK:255],[10E:377],[KTK:267],[CMM:1056],[J22:809],[J22:809],[J22:809],[UMA:237],[UMA:237],[UMA:237],[UMA:237],[CMM:1030],[CMM:1030],[CMM:1030],[CMM:1030])([SLD:1151],[SLD:1151],[SLD:1151],[SLD:1151],[MH3:507],[MH3:507],[MH3:507],[MH3:507],[MH3:117],[MH3:117],[MH3:117],[MH3:117],[MH3:17],[MH3:17],[MH3:17],[MH3:17],[CMM:806],[CMM:806],[CMM:806],[CMM:806],[POGW:7s],[POGW:7s],[POGW:7s])([MD1:25],[MD1:25],[MD1:25],[MD1:25])([V09:7],[V09:7],[V09:7])([MH3:209],[MH3:209],[MH3:209],[MH3:209])([SNC:246],[DSK:248])([OGW:12])
+LAYOUT SIDEBOARD:(2,3)(NONE,false,50)|([MM2:99],[MM2:99],[MM2:99],[MM2:99])([WTH:154],[WTH:154],[WTH:154])()([EMA:248],[EMA:248],[EMA:248],[EMA:248])([DKA:149])([SOM:196],[SOM:196],[SOM:196])

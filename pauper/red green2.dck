@@ -1,0 +1,28 @@
+3 [A25:141] Lightning Bolt
+4 [KHM:261] Highland Forest
+3 [HOP:124] Relic of Progenitus
+2 [LTR:169] Generous Ent
+4 [AFC:172] Utopia Sprawl
+12 [CSP:155] Snow-Covered Forest
+3 [CSP:154] Snow-Covered Mountain
+4 [MH3:208] Writhing Chrysalis
+4 [CSP:97] Skred
+2 [MH3:164] Nyxborn Hydra
+2 [MH3:232] Twisted Landscape
+2 [LTR:176] Many Partings
+3 [NEO:211] Tamiyo's Safekeeping
+1 [HOP:64] Rolling Thunder
+4 [MH3:150] Eldrazi Repurposer
+3 [CLB:215] Avenging Hunter
+3 [CMM:211] Crimson Fleet Commodore
+1 [DMU:260] Wooded Ridgeline
+SB: 2 [ISD:127] Ancient Grudge
+SB: 3 [PTC:gb218sb] Red Elemental Blast
+SB: 2 [CLB:165] Breath Weapon
+SB: 1 [MH1:191] Weather the Storm
+SB: 3 [MOC:309] Return to Nature
+SB: 2 [KTK:132] Feed the Clan
+SB: 1 [HOP:124] Relic of Progenitus
+SB: 1 [CMR:178] Fiery Cannonade
+LAYOUT MAIN:(1,6)(NONE,false,50)|([CSP:155],[CSP:155],[CSP:155],[CSP:155],[CSP:155],[CSP:155],[CSP:155],[CSP:155],[CSP:155],[CSP:155],[CSP:154],[CSP:154],[CSP:154],[DMU:260],[KHM:261],[KHM:261],[KHM:261],[KHM:261],[MH3:232],[MH3:232],[CSP:155],[CSP:155])([A25:141],[A25:141],[A25:141],[CSP:97],[CSP:97],[CSP:97],[CSP:97],[HOP:64])([AFC:172],[AFC:172],[AFC:172],[AFC:172],[LTR:176],[LTR:176])([MH3:208],[MH3:208],[MH3:208],[MH3:208],[MH3:150],[MH3:150],[MH3:150],[MH3:150])([HOP:124],[HOP:124],[HOP:124],[NEO:211],[NEO:211],[NEO:211])([LTR:169],[LTR:169],[MH3:164],[MH3:164],[CLB:215],[CLB:215],[CLB:215],[CMM:211],[CMM:211],[CMM:211])
+LAYOUT SIDEBOARD:(2,4)(NONE,false,50)|([PTC:gb218sb],[PTC:gb218sb],[PTC:gb218sb])([KTK:132],[KTK:132])([MH1:191])([HOP:124])([MOC:309],[MOC:309],[MOC:309])([ISD:127],[ISD:127])([CLB:165],[CLB:165])([CMR:178])

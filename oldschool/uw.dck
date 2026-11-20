@@ -1,0 +1,42 @@
+4 [WC98:bs112a] City of Brass
+4 [3ED:289] Tundra
+6 [PAL99:3] Island
+9 [ME3:217] Plains
+4 [3ED:79] Serendib Efreet
+1 [3ED:66] Mahamoti Djinn
+4 [3ED:44] White Knight
+4 [SUM:41] Swords to Plowshares
+2 [4ED:22] Disenchant
+2 [SUM:54] Counterspell
+1 [2ED:92] Water Elemental
+1 [2ED:47] Air Elemental
+2 [LEA:255] Juggernaut
+1 [3ED:274] Sol Ring
+1 [LEB:3] Balance
+1 [3ED:50] Braingeyser
+1 [3ED:51] Clone
+1 [2ED:32] Personal Incarnation
+1 [3ED:42] Veteran Bodyguard
+2 [2ED:68] Phantasmal Forces
+1 [2ED:87] Unsummon
+1 [4ED:108] Time Elemental
+1 [5ED:69] Wrath of God
+1 [3ED:82] Spell Blast
+1 [RQS:4] Healing Salve
+1 [LEB:25] Holy Strength
+1 [5ED:28] Divine Transformation
+1 [DRK:28] Ghost Ship
+1 [LEG:308] Tolaria
+SB: 1 [3ED:267] Nevinyrral's Disk
+SB: 1 [ATQ:82c] Strip Mine
+SB: 1 [CHR:24] Recall
+SB: 1 [LEG:56] Flash Counter
+SB: 1 [DRK:2] Blood of the Martyr
+SB: 2 [3ED:70] Phantasmal Terrain
+SB: 2 [RQS:8] Energy Flux
+SB: 1 [LEG:44] Acid Rain
+SB: 1 [2ED:18] Death Ward
+SB: 2 [3ED:74] Power Sink
+SB: 2 [4ED:22] Disenchant
+LAYOUT MAIN:(1,4)(NONE,false,50)|([WC98:bs112a],[WC98:bs112a],[WC98:bs112a],[WC98:bs112a],[3ED:289],[3ED:289],[3ED:289],[3ED:289],[LEG:308],[PAL99:3],[PAL99:3],[PAL99:3],[PAL99:3],[PAL99:3],[PAL99:3],[ME3:217],[ME3:217],[ME3:217],[ME3:217],[ME3:217],[ME3:217],[ME3:217],[ME3:217],[ME3:217])([3ED:79],[3ED:79],[3ED:79],[3ED:79],[3ED:66],[3ED:44],[3ED:44],[3ED:44],[3ED:44],[2ED:92],[2ED:47],[LEA:255],[LEA:255],[3ED:51],[2ED:32],[3ED:42],[2ED:68],[4ED:108],[2ED:68],[DRK:28])([SUM:41],[SUM:41],[SUM:41],[SUM:41],[4ED:22],[4ED:22],[SUM:54],[SUM:54],[LEB:3],[3ED:50],[2ED:87],[5ED:69],[3ED:82],[RQS:4],[LEB:25],[5ED:28])([3ED:274])
+LAYOUT SIDEBOARD:(3,4)(NONE,false,50)|([3ED:267])([ATQ:82c])([CHR:24])([2ED:18])([LEG:56])([DRK:2])([3ED:70],[3ED:70])([3ED:74],[3ED:74])([RQS:8],[RQS:8])([4ED:22],[4ED:22])([LEG:44])()

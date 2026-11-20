@@ -1,0 +1,82 @@
+1 [AFC:167] Rancor
+1 [ALA:158] Branching Bolt
+1 [MIR:115] Dark Banishing
+1 [DIS:147] Shielding Plax
+1 [KTK:159] Abomination of Gudul
+1 [AFC:166] Rampant Growth
+1 [RVR:138] Farseek
+1 [2X2:44] Deep Analysis
+1 [EMA:6] Coalition Honor Guard
+1 [M21:200] Return to Nature
+1 [CP1:3] Font of Fertility
+1 [TSR:76] Mystical Teachings
+1 [BRC:155] Prophetic Prism
+1 [VMA:102] Waterfront Bouncer
+1 [CHK:225] Kodama's Reach
+1 [DTK:163] Tormenting Voice
+1 [TSR:207] Greenseeker
+1 [WWK:69] Tomb Hex
+1 [CON:62] Dragonsoul Knight
+1 [DDE:51] Tribal Flames
+1 [KTK:162] Abzan Guide
+1 [THS:221] Traveler's Amulet
+1 [UMA:135] Ingot Chewer
+1 [CMM:6] Ulamog's Crusher
+1 [SCG:83] Carbonize
+1 [M10:175] Deadly Recluse
+1 [40K:261] Wayfarer's Bauble
+1 [UMA:102] Gurmag Angler
+1 [DMR:365] Recoil
+1 [APC:57] Bloodfire Infusion
+1 [DPA:25] Eyeblight's Ending
+1 [BFZ:7] Eldrazi Devastator
+1 [PRM:36280] Serum Visions
+1 [SLD:84] Lightning Bolt
+1 [CHK:198] Yamabushi's Flame
+1 [PLC:127] Evolution Charm
+1 [CMD:169] Sakura-Tribe Elder
+1 [VMA:24] Devout Witness
+1 [CNS:129] Twisted Abomination
+1 [CMA:198] Wrecking Ball
+1 [RAV:126] Galvanic Arc
+1 [MH3:164] Nyxborn Hydra
+17 [THS:247] Forest
+2 [ISD:261] Mountain
+2 [THS:237] Island
+2 [THS:239] Swamp
+2 [THS:231] Plains
+1 [LTC:301] Command Tower
+1 [J22:832] Warped Landscape
+1 [CMR:499] Transguild Promenade
+1 [NEO:273] Rugged Highlands
+1 [C13:294] Gruul Guildgate
+1 [CMA:252] Golgari Guildgate
+1 [F12:10] Evolving Wilds
+1 [ALA:224] Grixis Panorama
+1 [LCI:279] Promising Vein
+1 [DMU:260] Wooded Ridgeline
+1 [M15:204] Undergrowth Scavenger
+1 [UMA:188] Travel Preparations
+1 [CLB:165] Breath Weapon
+1 [HA5:4] Ray of Revelation
+1 [BFZ:70] Brilliant Spectrum
+1 [MMQ:170] Vendetta
+1 [NCC:237] Treasure Cruise
+1 [CMD:155] Fierce Empath
+1 [AVR:169] Borderland Ranger
+1 [AVR:188] Pathbreaker Wurm
+1 [MM2:229] Skyreach Manta
+1 [TSB:46] Shadow Guildmage
+1 [INV:215] Thornscape Apprentice
+1 [GRN:256] Selesnya Guildgate
+1 [M21:72] Spined Megalodon
+1 [CMA:154] Thornweald Archer
+1 [SCG:49] Rush of Knowledge
+1 [ORI:274] Divine Verdict
+1 [PCA:62] Cultivate
+1 [CN2:185] Lay of the Land
+1 [CMD:11] Congregate
+1 [ARC:3] Oblivion Ring
+SB: 1 [JMP:451] Fusion Elemental
+LAYOUT MAIN:(1,9)(NONE,false,50)|([ORI:274],[HA5:4],[VMA:24],[EMA:6],[CMD:11],[ARC:3])([MMQ:170],[MIR:115],[UMA:102],[TSB:46],[DPA:25],[CNS:129],[WWK:69])([ALA:158],[DIS:147],[KTK:159],[KTK:162],[DMR:365],[CMA:198])([THS:221],[40K:261],[BFZ:7],[CMM:6],[MM2:229],[BRC:155])([DTK:163],[CON:62],[DDE:51],[UMA:135],[SCG:83],[APC:57],[SLD:84],[CHK:198],[RAV:126],[CLB:165])([2X2:44],[TSR:76],[VMA:102],[PRM:36280],[BFZ:70],[NCC:237],[M21:72],[SCG:49])([M15:204],[UMA:188],[CMD:155],[AVR:169],[AVR:188],[INV:215],[CMA:154],[AFC:166],[RVR:138],[M21:200],[CP1:3],[CHK:225],[MH3:164],[PCA:62],[AFC:167],[PLC:127],[CMD:169],[TSR:207],[M10:175],[CN2:185])([THS:247],[THS:247],[THS:247],[THS:247],[THS:247],[THS:247],[THS:247],[THS:247],[THS:247],[THS:247],[THS:247],[THS:247],[THS:247],[THS:247],[THS:247],[THS:247],[THS:247])([LTC:301],[J22:832],[CMR:499],[NEO:273],[C13:294],[CMA:252],[F12:10],[ALA:224],[LCI:279],[DMU:260],[GRN:256],[ISD:261],[ISD:261],[THS:237],[THS:237],[THS:239],[THS:239],[THS:231],[THS:231])
+LAYOUT SIDEBOARD:(1,1)(NONE,false,50)|([JMP:451])

@@ -1,0 +1,90 @@
+1 [DMR:281] Counterspell
+1 [DSC:282] Halimar Depths
+1 [TSR:375] Dovin's Veto
+1 [2ED:285] Tundra
+1 [CMA:277] Temple of the False God
+1 [ZEN:219] Marsh Flats
+1 [2XM:324] Mystic Gate
+1 [KTK:233] Flooded Strand
+1 [DMR:385] Mind Stone
+1 [J22:797] Solemn Simulacrum
+1 [OTC:85] Path to Exile
+1 [ME2:37] Swords to Plowshares
+1 [MH3:224] Polluted Delta
+1 [BFZ:236] Evolving Wilds
+1 [TSR:408] Mystic Sanctuary
+1 [MKC:90] Wall of Omens
+1 [SLD:710] Command Tower
+1 [CMR:710] Reliquary Tower
+1 [RIX:44] Negate
+1 [EMA:247] Tranquil Cove
+1 [CMR:30] Kor Cartographer
+1 [DMC:210] Flood Plain
+1 [DMU:249] Idyllic Beachfront
+1 [C20:312] Skycloud Expanse
+1 [DMC:239] Terramorphic Expanse
+1 [LCI:273] Hidden Cataract
+1 [RVR:280] Hallowed Fountain
+8 [3ED:293] Plains
+6 [DPA:99] Island
+1 [MM3:240] Misty Rainforest
+1 [G09:9] Windswept Heath
+1 [CMM:946] Duplicant
+1 [GTC:234] Prophetic Prism
+1 [AFC:217] Swiftfoot Boots
+1 [CMA:220] Lightning Greaves
+1 [TSR:81] Reality Acid
+1 [ISD:15] Fiend Hunter
+1 [OGW:157] Reflector Mage
+1 [AER:176] Servo Schematic
+1 [5DN:140] Neurok Stealthsuit
+1 [V10:12] Sol Ring
+1 [ELD:331] Arcane Signet
+1 [M11:38] War Priest of Thune
+1 [MH1:214] Soulherder
+1 [UMA:45] Archaeomancer
+1 [USG:88] Peregrine Drake
+1 [DFT:219] Riptide Gearhulk
+1 [PAKH:63s] New Perspectives
+1 [GK2:15] Lavinia of the Tenth
+1 [CNS:109] Traveler's Cloak
+1 [MH3:44] Static Prison
+1 [CM2:201] Mycosynth Wellspring
+1 [PRM:86128] Mulldrifter
+1 [GK2:3] Azorius Justiciar
+1 [CLU:54] Azorius Arrester
+1 [DDU:54] Ichor Wellspring
+1 [GK2:10] Detention Sphere
+1 [C13:1] Act of Authority
+1 [AVR:50] Elgaud Shieldmate
+1 [CLB:716] Curse of the Swine
+1 [LCI:28] Oltec Cloud Guard
+1 [GNT:55] Pilgrim's Eye
+1 [AFR:9] Dawnbringer Cleric
+1 [BRO:12] Loran of the Third Path
+1 [M12:37] Stonehorn Dignitary
+1 [TD2:12] Glimmerpoint Stag
+1 [GTC:20] Luminate Primordial
+1 [MOM:25] Knight of the New Coalition
+1 [RNA:168] Dovin's Acuity
+1 [M21:238] Skyscanner
+1 [DIS:159] Azorius Signet
+1 [AFC:65] Cataclysmic Gearhulk
+1 [CM2:257] Lonely Sandbar
+1 [C15:304] Secluded Steppe
+1 [AKR:291] Desert of the True
+1 [C20:267] Desert of the Mindful
+1 [C13:285] Drifting Meadow
+1 [USG:324] Remote Isle
+1 [PRM:83828] Confounding Conundrum
+1 [SLD:299] Mother of Runes
+1 [SIS:60] Drogskol Captain
+1 [PM20:43p] Agent of Treachery
+1 [SLD:1463] Giver of Runes
+1 [3ED:46] Wrath of God
+1 [LTC:272] Supreme Verdict
+1 [WOC:94] Glen Elendra Archmage
+1 [J25:283] Aether Channeler
+SB: 1 [CNS:41] Brago, King Eternal
+LAYOUT MAIN:(1,9)(CMC,false,50)|([SLD:710],[BFZ:236],[DMC:210],[KTK:233],[DSC:282],[RVR:280],[LCI:273],[DMU:249],[DPA:99],[DPA:99],[DPA:99],[DPA:99],[ZEN:219],[MM3:240],[2XM:324],[TSR:408],[3ED:293],[3ED:293],[3ED:293],[3ED:293],[3ED:293],[3ED:293],[3ED:293],[MH3:224],[CMR:710],[C20:312],[CMA:277],[DMC:239],[EMA:247],[2ED:285],[G09:9],[3ED:293],[DPA:99],[DPA:99],[CM2:257],[C15:304],[AKR:291],[C20:267],[C13:285],[USG:324])([MH3:44],[SLD:299],[SLD:1463])([CLU:54],[AFR:9],[DDU:54],[CMA:220],[CM2:201],[5DN:140],[GTC:234],[AER:176],[AFC:217],[MKC:90],[M11:38],[PRM:83828])([C13:1],[GK2:10],[RNA:168],[ISD:15],[BRO:12],[GNT:55],[TSR:81],[OGW:157],[M21:238],[MH1:214],[CNS:109],[SIS:60],[J25:283])([UMA:45],[GK2:3],[AVR:50],[TD2:12],[MOM:25],[CMR:30],[LCI:28],[J22:797],[M12:37],[WOC:94])([GK2:15],[PRM:86128],[USG:88],[DFT:219])([CMM:946],[PAKH:63s],[GTC:20],[AFC:65],[PM20:43p])([V10:12],[DMR:385],[ELD:331],[DIS:159])([DMR:281],[OTC:85],[ME2:37],[CLB:716],[TSR:375],[RIX:44],[3ED:46],[LTC:272])
+LAYOUT SIDEBOARD:(1,1)(NONE,false,50)|([CNS:41])

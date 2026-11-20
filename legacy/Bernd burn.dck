@@ -1,0 +1,21 @@
+4 [CHK:178] Lava Spike
+4 [PD2:17] Lightning Bolt
+4 [RNA:115] Skewer the Critics
+4 [KTK:118] Monastery Swiftspear
+2 [SCG:100] Pyrostatic Pillar
+4 [ME3:90] Chain Lightning
+3 [USG:346] Mountain
+16 [USG:344] Mountain
+4 [ZEN:126] Goblin Guide
+4 [VMA:159] Fireblast
+4 [JOU:94] Eidolon of the Great Revel
+4 [PD2:18] Price of Progress
+3 [ORI:143] Exquisite Firecraft
+SB: 3 [DDK:68] Sulfuric Vortex
+SB: 3 [8ED:300] Ensnaring Bridge
+SB: 4 [MMA:86] Faerie Macabre
+SB: 2 [WWK:90] Searing Blaze
+SB: 1 [ORI:143] Exquisite Firecraft
+SB: 2 [RNA:107] Light Up the Stage
+LAYOUT MAIN:(1,5)(NONE,false,50)|([ZEN:126],[ZEN:126],[ZEN:126],[ZEN:126],[KTK:118],[KTK:118],[KTK:118],[KTK:118],[JOU:94],[JOU:94],[JOU:94],[JOU:94])([PD2:18],[PD2:18],[PD2:18],[PD2:18],[VMA:159],[VMA:159],[VMA:159],[VMA:159])([PD2:17],[PD2:17],[PD2:17],[PD2:17],[ME3:90],[ME3:90],[ME3:90],[ME3:90],[CHK:178],[CHK:178],[CHK:178],[CHK:178],[RNA:115],[RNA:115],[RNA:115],[RNA:115])([SCG:100],[SCG:100],[ORI:143],[ORI:143],[ORI:143])([USG:346],[USG:346],[USG:346],[USG:344],[USG:344],[USG:344],[USG:344],[USG:344],[USG:344],[USG:344],[USG:344],[USG:344],[USG:344],[USG:344],[USG:344],[USG:344],[USG:344],[USG:344],[USG:344])
+LAYOUT SIDEBOARD:(2,3)(NONE,false,50)|([8ED:300],[8ED:300],[8ED:300],[RNA:107],[RNA:107],[DDK:68])()([MMA:86],[MMA:86],[MMA:86],[MMA:86])([DDK:68],[DDK:68])([WWK:90],[WWK:90])([ORI:143])

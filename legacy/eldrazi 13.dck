@@ -1,0 +1,27 @@
+NAME:eldrazi
+2 [OGW:183a] Wastes
+4 [AER:181] Walking Ballista
+4 [MM2:240] Eldrazi Temple
+3 [MM2:242] Eye of Ugin
+2 [EMA:240] Karakas
+2 [EXO:143] City of Traitors
+4 [OGW:6] Matter Reshaper
+4 [AVR:226] Cavern of Souls
+4 [OGW:2] Eldrazi Mimic
+4 [OGW:12] Warping Wail
+4 [OGW:7] Reality Smasher
+4 [V12:1] Ancient Tomb
+4 [BFZ:8] Endless One
+4 [OGW:9] Thought-Knot Seer
+3 [MMA:213] Relic of Progenitus
+4 [RTR:231] Pithing Needle
+1 [BOK:163] Umezawa's Jitte
+4 [EMA:248] Wasteland
+SB: 3 [LRW:262] Thorn of Amethyst
+SB: 2 [M14:215] Ratchet Bomb
+SB: 2 [MM2:79] Dismember
+SB: 4 [MMA:203] Chalice of the Void
+SB: 3 [MM2:99] Surgical Extraction
+SB: 1 [VMA:277] Nevinyrral's Disk
+LAYOUT MAIN:(1,5)(NONE,false,50)|([AER:181],[AER:181],[AER:181],[AER:181],[OGW:9],[OGW:9],[OGW:9],[OGW:9],[OGW:2],[OGW:2],[OGW:2],[OGW:2],[OGW:6],[OGW:6],[OGW:6],[OGW:6],[OGW:7],[OGW:7],[OGW:7],[OGW:7],[BFZ:8],[BFZ:8],[BFZ:8],[BFZ:8])([EXO:143],[EXO:143],[AVR:226],[AVR:226],[AVR:226],[AVR:226],[MM2:242],[MM2:242],[MM2:242],[EMA:240],[EMA:240],[MM2:240],[MM2:240],[MM2:240],[MM2:240],[V12:1],[V12:1],[V12:1],[V12:1],[OGW:183a],[OGW:183a],[EMA:248],[EMA:248],[EMA:248],[EMA:248])([BOK:163],[OGW:12],[OGW:12],[OGW:12],[OGW:12])([MMA:213],[MMA:213],[MMA:213])([RTR:231],[RTR:231],[RTR:231],[RTR:231])
+LAYOUT SIDEBOARD:(2,4)(NONE,false,50)|([M14:215],[M14:215])([MM2:99],[MM2:99],[MM2:99])([LRW:262],[LRW:262],[LRW:262])([MMA:203],[MMA:203],[MMA:203],[MMA:203])([MM2:79],[MM2:79])([VMA:277])()()

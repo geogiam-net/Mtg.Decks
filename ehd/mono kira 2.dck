@@ -1,0 +1,72 @@
+31 [DOM:255] Island
+1 [ELD:247] Mystic Sanctuary
+1 [PM19:249s] Detection Tower
+1 [DMC:227] Reliquary Tower
+1 [WWK:137] Halimar Depths
+1 [2ED:270] Sol Ring
+1 [MB2:102] Arcane Lighthouse
+1 [ONS:71] Blatant Thievery
+1 [W16:6] Sphinx of Magosi
+1 [CM2:200] Mind Stone
+1 [5DN:164] Vedalken Shackles
+1 [C15:103] Reins of Power
+1 [MB2:34] Ponder
+1 [WC03:pk66] Arcanis the Omnipotent
+1 [PRIX:45p] Nezahal, Primal Tide
+1 [F02:9] Forbid
+1 [KHC:37] Curse of the Swine
+1 [EXO:30] Dominating Licid
+1 [CHK:72] Keiga, the Tide Star
+1 [TSR:97] Vesuvan Shapeshifter
+1 [TSR:320] Trinket Mage
+1 [C14:116] Ixidron
+1 [PM20:69] Negate
+1 [UMA:1] All Is Dust
+1 [TPR:42] Capsize
+1 [MH3:349] Sapphire Medallion
+1 [EMA:43] Counterspell
+1 [UDS:50] Treachery
+1 [MMQ:62] Bribery
+1 [BRR:54] Soul-Guide Lantern
+1 [MRD:241] Silver Myr
+1 [TSR:52] Ancestral Vision
+1 [MB2:167] Merchant Scroll
+1 [WOC:111] Sower of Temptation
+1 [2XM:62] Pongify
+1 [C19:100] Thousand Winds
+1 [LCI:54] Eaten by Piranhas
+1 [8ED:60] Archivist
+1 [CMM:84] Cyclonic Rift
+1 [ONS:72] Callous Oppressor
+1 [CMM:122] Stormsurge Kraken
+1 [LCI:364] Kitesail Larcenist
+1 [LCC:166] Rapid Hybridization
+1 [INV:54] Empress Galina
+1 [USG:76] Gilded Drake
+1 [ROE:75] Lighthouse Chronologist
+1 [ZEN:62] Roil Elemental
+1 [2X2:43] Consecrated Sphinx
+1 [MH3:220] Flooded Strand
+1 [PRM:43582] Polluted Delta
+1 [MM3:244] Scalding Tarn
+1 [MM3:240] Misty Rainforest
+1 [C20:250] Silent Arbiter
+1 [BLC:170] An Offer You Can't Refuse
+1 [2ED:260] Mana Vault
+1 [FDN:51] Sphinx of Forgotten Lore
+1 [DSK:373] Overlord of the Floodpits
+1 [MOM:58] Faerie Mastermind
+1 [MID:340] Sludge Monster
+1 [VMA:277] Nevinyrral's Disk
+1 [OGW:55] Gift of Tusks
+1 [SLD:91] Swan Song
+1 [MH3:78] Utter Insignificance
+1 [LCC:177] Thieving Skydiver
+1 [CMM:101] Kaho, Minamo Historian
+1 [F04:12] Brainstorm
+1 [TMP:330] Wasteland
+1 [2XM:61] Phyrexian Metamorph
+1 [V12:1] Ancient Tomb
+SB: 1 [BOK:40] Kira, Great Glass-Spinner
+LAYOUT MAIN:(1,9)(CMC,false,50)|([DOM:255],[DOM:255],[DOM:255],[DOM:255],[DOM:255],[DOM:255],[DOM:255],[DOM:255],[DOM:255],[DOM:255],[DOM:255],[DOM:255],[DOM:255],[DOM:255],[DOM:255],[DOM:255],[DOM:255],[DOM:255],[DOM:255],[DOM:255],[DOM:255],[DOM:255],[DOM:255],[DOM:255],[DOM:255],[DOM:255],[DOM:255],[DOM:255],[DOM:255],[DOM:255],[DOM:255],[ELD:247],[PM19:249s],[DMC:227],[WWK:137],[MB2:102],[MH3:220],[PRM:43582],[MM3:244],[MM3:240],[TMP:330],[V12:1])([2ED:270],[MB2:34],[BRR:54],[2XM:62],[LCC:166],[BLC:170],[2ED:260],[OGW:55],[SLD:91],[F04:12])([CM2:200],[KHC:37],[PM20:69],[MH3:349],[EMA:43],[MRD:241],[MB2:167],[LCI:54],[CMM:84],[USG:76],[ROE:75],[MOM:58],[MH3:78],[LCC:177])([5DN:164],[F02:9],[EXO:30],[TSR:320],[TPR:42],[ONS:72],[LCI:364])([C15:103],[WOC:111],[8ED:60],[C20:250],[FDN:51],[VMA:277],[CMM:101],[2XM:61])([TSR:97],[C14:116],[UDS:50],[MMQ:62],[CMM:122],[INV:54],[DSK:373],[MID:340])([W16:6],[WC03:pk66],[CHK:72],[C19:100],[ZEN:62],[2X2:43])([ONS:71],[PRIX:45p],[UMA:1])([TSR:52])
+LAYOUT SIDEBOARD:(1,1)(NONE,false,50)|([BOK:40])

@@ -1,0 +1,32 @@
+4 [APC:47] Phyrexian Arena
+13 [DKM:44] Swamp
+4 [3ED:115] Hypnotic Specter
+4 [WC01:ar131] Duress
+4 [3ED:41] Swords to Plowshares
+4 [MH2:294] Vindicate
+3 [APC:140] Caves of Koilos
+4 [ONC:167] Tainted Field
+2 [TSB:54] Withered Wretch
+3 [TMP:333] Plains
+4 [ONS:28] Exalted Angel
+1 [WC98:bs155sb] Phyrexian Furnace
+4 [AFC:66] Eternal Dragon
+1 [DMR:263] Enlightened Tutor
+2 [ONS:157] Infest
+1 [MKC:80] Seal of Cleansing
+1 [PRM:31475] Smother
+2 [APC:102] Gerrard's Verdict
+1 [3ED:46] Wrath of God
+SB: 1 [USG:149] Planar Void
+SB: 2 [MKC:80] Seal of Cleansing
+SB: 1 [C14:278] Tormod's Crypt
+SB: 1 [INV:317] Tsabo's Web
+SB: 1 [WC98:bs155sb] Phyrexian Furnace
+SB: 1 [ULG:51] Engineered Plague
+SB: 1 [PTC:ml22] Disenchant
+SB: 2 [SUM:12] Circle of Protection: Red
+SB: 3 [ONS:127] Blackmail
+SB: 1 [3ED:46] Wrath of God
+SB: 1 [APC:102] Gerrard's Verdict
+LAYOUT MAIN:(1,6)(NONE,false,50)|([DKM:44],[DKM:44],[DKM:44],[DKM:44],[DKM:44],[DKM:44],[DKM:44],[DKM:44],[DKM:44],[DKM:44],[DKM:44],[DKM:44],[DKM:44],[TMP:333],[TMP:333],[TMP:333],[APC:140],[APC:140],[APC:140],[ONC:167],[ONC:167],[ONC:167],[ONC:167])([TSB:54],[TSB:54],[3ED:115],[3ED:115],[3ED:115],[3ED:115],[ONS:28],[ONS:28],[ONS:28],[ONS:28],[AFC:66],[AFC:66],[AFC:66],[AFC:66])([3ED:41],[3ED:41],[3ED:41],[3ED:41],[MH2:294],[MH2:294],[MH2:294],[MH2:294],[ONS:157],[ONS:157],[PRM:31475],[3ED:46])([WC01:ar131],[WC01:ar131],[WC01:ar131],[WC01:ar131],[APC:102],[APC:102])([APC:47],[APC:47],[APC:47],[APC:47])([WC98:bs155sb],[DMR:263],[MKC:80])
+LAYOUT SIDEBOARD:(4,3)(NONE,false,50)|([MKC:80],[MKC:80])([PTC:ml22])([ONS:127],[ONS:127],[ONS:127])([ULG:51])([3ED:46])([APC:102])([INV:317])([SUM:12],[SUM:12])()([C14:278])([USG:149])([WC98:bs155sb])

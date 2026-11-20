@@ -1,0 +1,38 @@
+1 [2ED:278] Badlands
+1 [ONS:313] Bloodstained Mire
+3 [RAV:291] Island
+1 [KTK:263] Mountain
+4 [ONS:321] Polluted Delta
+4 [MM3:244] Scalding Tarn
+2 [HOP:153] Swamp
+3 [VMA:323] Underground Sea
+2 [ME4:260] Volcanic Island
+4 [PCA:82] Baleful Strix
+2 [UMA:102] Gurmag Angler
+3 [ISD:78] Snapcaster Mage
+4 [ICE:61] Brainstorm
+2 [TMP:128] Diabolic Edict
+2 [FNMP:208] Fatal Push
+1 [WAR:127] Finale of Promise
+4 [JR:83] Force of Will
+1 [EMA:92] Hymn to Tourach
+2 [PTC:181] Kolaghan's Command
+2 [SWS:113] Lightning Bolt
+4 [M10:68] Ponder
+3 [LRW:145] Thoughtseize
+2 [A25:62] Jace, the Mind Sculptor
+1 [EMN:93] Liliana, the Last Hope
+2 [WAR:61] Narset, Parter of Veils
+SB: 1 [EMN:93] Liliana, the Last Hope
+SB: 1 [WAR:228] Ashiok, Dream Render
+SB: 2 [MM3:90] Blood Moon
+SB: 1 [ME4:39] Blue Elemental Blast
+SB: 1 [E01:83] Dreadbore
+SB: 1 [UMA:227] Engineered Explosives
+SB: 2 [CMD:46] Flusterstorm
+SB: 2 [5ED:94] Hydroblast
+SB: 1 [5ED:262] Pyroblast
+SB: 1 [2ED:170] Red Elemental Blast
+SB: 2 [MM2:99] Surgical Extraction
+LAYOUT MAIN:(1,5)(NONE,false,50)|([A25:62],[A25:62],[EMN:93],[WAR:61],[WAR:61])([PCA:82],[PCA:82],[PCA:82],[PCA:82],[UMA:102],[UMA:102],[ISD:78],[ISD:78],[ISD:78])([FNMP:208],[FNMP:208],[WAR:127],[JR:83],[JR:83],[JR:83],[JR:83],[EMA:92],[PTC:181],[PTC:181],[SWS:113],[SWS:113],[LRW:145],[LRW:145],[LRW:145],[TMP:128],[TMP:128])([M10:68],[M10:68],[M10:68],[M10:68],[ICE:61],[ICE:61],[ICE:61],[ICE:61])([2ED:278],[ONS:313],[RAV:291],[RAV:291],[RAV:291],[KTK:263],[ONS:321],[ONS:321],[ONS:321],[ONS:321],[MM3:244],[MM3:244],[MM3:244],[MM3:244],[HOP:153],[HOP:153],[VMA:323],[VMA:323],[VMA:323],[ME4:260],[ME4:260])
+LAYOUT SIDEBOARD:(3,5)(NONE,false,50)|([EMN:93])([WAR:228])([UMA:227])([MM2:99],[MM2:99])([2ED:170])([E01:83])([ME4:39])([5ED:94],[5ED:94])([CMD:46],[CMD:46])([5ED:262])([MM3:90],[MM3:90])()()()()

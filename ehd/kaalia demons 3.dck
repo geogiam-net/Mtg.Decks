@@ -1,0 +1,100 @@
+1 [LEA:277] Badlands
+1 [RTR:238] Blood Crypt
+1 [ONS:321] Polluted Delta
+1 [MH3:360] Windswept Heath
+1 [PRM:36254] Bloodstained Mire
+1 [A25:238] Fetid Heath
+2 [GNT:60] Plains
+1 [PRM:47979] Command Tower
+2 [CHK:298] Swamp
+1 [BRB:120] Mountain
+1 [MM3:249] Verdant Catacombs
+1 [MH3:220] Flooded Strand
+1 [RVR:285] Sacred Foundry
+1 [LEB:282] Scrubland
+1 [MIR:329] Rocky Tar Pit
+1 [C18:268] Mountain Valley
+1 [2XM:320] Graven Cairns
+1 [2XM:325] Rugged Prairie
+1 [C18:231] Akoum Refuge
+1 [OGW:168] Cinder Barrens
+1 [AKH:274] Stone Quarry
+1 [C17:250] Forsaken Sanctuary
+1 [M12:225] Dragonskull Summit
+1 [MD1:16] Isolated Chapel
+1 [ISD:238] Clifftop Retreat
+1 [DMC:236] Temple of Malice
+1 [BLC:344] Temple of Triumph
+1 [C21:325] Temple of Silence
+1 [DMU:247] Geothermal Bog
+1 [DMU:257] Sunlit Marsh
+1 [DMU:254] Sacred Peaks
+1 [C14:285] Bojuka Bog
+1 [CLB:916] Spinerock Knoll
+1 [CLB:907] Path of Ancestry
+1 [NCC:446] Vivid Meadow
+1 [PIP:277] Nomad Outpost
+1 [MH3:226] Shattered Landscape
+1 [KLD:246] Inspiring Vantage
+1 [MOC:443] Vault of the Archangel
+1 [STH:143] Volrath's Stronghold
+1 [BBD:110] Swords to Plowshares
+1 [MH1:205] Kaya's Guile
+1 [MH1:37] Winds of Abandon
+1 [F04:11] Mother of Runes
+1 [EMA:4] Benevolent Bodyguard
+1 [C13:1] Act of Authority
+1 [BRO:14] Loran's Escape
+1 [ONC:142] Soul-Guide Lantern
+1 [H1R:3] Giver of Runes
+1 [CMD:253] Lightning Greaves
+1 [C15:130] Phyrexian Arena
+1 [DMC:115] Night's Whisper
+1 [ONC:95] Painful Truths
+1 [CMM:191] Toxic Deluge
+1 [DMC:172] Terminate
+1 [ONE:108] Sheoldred's Edict
+1 [LTC:265] Anguished Unmaking
+1 [GPT:157] Godless Shrine
+1 [C20:80] Cataclysmic Gearhulk
+1 [NEO:13] Farewell
+1 [PRNA:199s] Rakdos, the Showstopper
+1 [CMM:521] Rune-Scarred Demon
+1 [M13:103] Nefarox, Overlord of Grixis
+1 [PZ1:38] Abyssal Persecutor
+1 [M14:115] Shadowborn Demon
+1 [CNS:29] Reign of the Pit
+1 [C19:125] Overseer of the Damned
+1 [M15:110] Ob Nixilis, Unshackled
+1 [CMM:151] Demonlord Belzenlok
+1 [CON:117] Malfegor
+1 [RVR:98] Woebringer Demon
+1 [PORI:104s] Kothophed, Soul Hoarder
+1 [GRN:69] Doom Whisperer
+1 [PRM:64422] Archfiend of Ifnir
+1 [AVR:107] Harvester of Souls
+1 [KTK:168] Butcher of the Horde
+1 [C18:19] Sower of Discord
+1 [GTC:71] Lord of the Void
+1 [SOM:57] Carnifex Demon
+1 [C14:21] Demon of Wailing Agonies
+1 [C14:137] Bloodgift Demon
+1 [DGM:104] Sire of Insanity
+1 [CMD:79] Dread Cacodemon
+1 [KLD:73] Demon of Dark Schemes
+1 [2X2:251] Master of Cruelties
+1 [ISD:112] Reaper from the Abyss
+1 [DVD:43] Reiver Demon
+1 [C14:157] Promise of Power
+1 [CM2:160] Merciless Eviction
+1 [PM19:107s] Liliana's Contract
+1 [C17:167] Crackling Doom
+1 [WOC:149] Sol Ring
+1 [THB:315] Nightmare Shepherd
+1 [DVD:16] Otherworldly Journey
+1 [WOE:33] Stroke of Midnight
+1 [CMA:223] Orzhov Signet
+1 [MOC:348] Arcane Signet
+SB: 1 [CM1:9] Kaalia of the Vast
+LAYOUT MAIN:(1,8)(NONE,false,50)|([PRNA:199s],[CMM:521],[M13:103],[PZ1:38],[M14:115],[CNS:29],[C19:125],[M15:110],[CMM:151],[CON:117],[RVR:98],[PORI:104s],[GRN:69],[PRM:64422],[AVR:107],[KTK:168],[C18:19],[GTC:71],[SOM:57],[C14:21],[C14:137],[DGM:104],[CMD:79],[KLD:73],[2X2:251],[ISD:112],[DVD:43],[THB:315])([CMM:191],[DMC:172],[ONE:108],[LTC:265],[BBD:110],[MH1:205],[MH1:37],[C17:167],[WOE:33])([PRM:36254],[PRM:47979],[CHK:298],[CHK:298],[BRB:120],[MM3:249],[MH3:220],[CLB:916],[CLB:907],[NCC:446],[PIP:277],[LEA:277],[RTR:238],[ONS:321],[GPT:157],[KLD:246],[MH3:360],[A25:238],[GNT:60],[GNT:60],[RVR:285],[LEB:282],[MIR:329],[C18:268],[2XM:320],[2XM:325],[C18:231],[OGW:168],[AKH:274],[C17:250],[M12:225],[MD1:16],[ISD:238],[DMC:236],[BLC:344],[C21:325],[DMU:247],[DMU:257],[DMU:254],[C14:285],[MH3:226],[MOC:443],[STH:143])([F04:11],[EMA:4],[BRO:14],[H1R:3],[CMD:253],[DVD:16])([C15:130],[DMC:115],[ONC:95],[C14:157],[PM19:107s])([ONC:142],[C13:1])([NEO:13],[C20:80],[CM2:160])([WOC:149],[CMA:223],[MOC:348])
+LAYOUT SIDEBOARD:(1,1)(NONE,false,50)|([CM1:9])
