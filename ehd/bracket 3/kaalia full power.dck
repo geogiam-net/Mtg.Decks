@@ -8,7 +8,6 @@
 1 [PRM:47979] Command Tower
 1 [CHK:298] Swamp
 1 [MM3:249] Verdant Catacombs
-1 [MH3:220] Flooded Strand
 1 [RVR:285] Sacred Foundry
 1 [LEB:282] Scrubland
 1 [MIR:329] Rocky Tar Pit
@@ -44,19 +43,12 @@
 1 [JMP:119] Linvala, Keeper of Silence
 1 [UMA:196] Angel of Despair
 1 [ORI:273] Aegis Angel
-1 [MH1:205] Kaya's Guile
 1 [C14:158] Read the Bones
 1 [CMD:253] Lightning Greaves
-1 [DMC:115] Night's Whisper
 1 [ONC:95] Painful Truths
 1 [CMM:191] Toxic Deluge
-1 [ONE:108] Sheoldred's Edict
 1 [GPT:157] Godless Shrine
-1 [C20:80] Cataclysmic Gearhulk
-1 [NEO:13] Farewell
-1 [WC04:jn2] Akroma's Vengeance
 1 [C17:167] Crackling Doom
-1 [WOC:149] Sol Ring
 1 [DMC:177] Arcane Signet
 1 [CMA:223] Orzhov Signet
 1 [2ED:46] Wrath of God
@@ -65,11 +57,9 @@
 1 [CMD:257] Rakdos Signet
 1 [ZNR:127] Soul Shatter
 1 [C21:11] Angel of the Ruins
-1 [M13:129] Fervor
 1 [TSR:106] Damnation
 1 [CM2:223] Swiftfoot Boots
 1 [PM19:9s] Cleansing Nova
-1 [TMP:151] Reanimate
 1 [CLB:161] Ancient Copper Dragon
 1 [CLB:111] Ancient Brass Dragon
 1 [CLB:3] Ancient Gold Dragon
@@ -79,12 +69,10 @@
 1 [CON:117] Malfegor
 1 [THB:315] Nightmare Shepherd
 1 [2ED:105] Demonic Tutor
-1 [DMR:263] Enlightened Tutor
 1 [DMR:314] Vampiric Tutor
 1 [CLB:790] Drakuseth, Maw of Flames
 1 [C17:141] Ryusei, the Falling Star
 1 [CMM:530] Balefire Dragon
-1 [STX:283] Velomachus Lorehold
 1 [DRB:9] Kokusho, the Evening Star
 1 [KTK:263] Mountain
 1 [PZ1:11] Reya Dawnbringer
@@ -95,8 +83,20 @@
 1 [MH3:351] Arena of Glory
 1 [30A:572] Plateau
 1 [CHK:277] Hall of the Bandit Lord
-1 [DGM:104] Sire of Insanity
 1 [V15:13] Platinum Angel
+1 [SLD:296] Mother of Runes
+1 [BRO:14] Loran's Escape
+1 [MB2:147] Giver of Runes
+1 [TPR:110] Necrologia
+1 [CLB:780] Blasphemous Act
+1 [CM2:160] Merciless Eviction
+1 [PD3:15] Reanimate
+1 [ACR:87] Black Market Connections
+1 [DDE:27] Phyrexian Arena
+1 [30A:563] Sol Ring
+1 [2X2:251] Master of Cruelties
+1 [FIN:1] Summon: Bahamut
+1 [J16:6] Imperial Seal
 SB: 1 [CM1:9] Kaalia of the Vast
-LAYOUT MAIN:(1,9)(NONE,false,50)|([C14:158],[DMC:115],[ONC:95])([GNT:60],[KTK:263],[CHK:298],[30A:572],[PRM:36254],[PRM:47979],[MM3:249],[MH3:220],[CLB:916],[CLB:907],[NCC:446],[PIP:277],[LEA:277],[RTR:238],[ONS:321],[GPT:157],[KLD:246],[MH3:360],[A25:238],[RVR:285],[LEB:282],[MIR:329],[C18:268],[2XM:320],[C18:231],[OGW:168],[AKH:274],[C17:250],[M12:225],[MD1:16],[ISD:238],[DMC:236],[BLC:344],[C21:325],[DMU:247],[DMU:257],[DMU:254],[C14:285],[MH3:226],[STH:143],[MH3:351],[CHK:277])([CM2:223],[CMD:253],[M13:129])([WOC:149],[DMC:177],[CMA:223],[HOP:107],[CMD:257])([NEO:13],[WC04:jn2],[C20:80],[MH1:205],[CMM:191],[ONE:108],[C17:167],[2ED:46],[ZNR:127],[TSR:106],[PM19:9s])([CLB:161],[CLB:111],[CLB:3],[C21:11],[CMM:184],[CMM:151],[GTC:71],[CON:117],[THB:315],[CMM:338],[EMA:17],[CMM:54],[ORI:273],[UMA:196],[JMP:119],[PHEL:6],[CLB:790],[C17:141],[CMM:530],[STX:283],[DRB:9],[TSB:1],[CMA:3])([2ED:105],[DMR:263],[DMR:314])([USG:218],[TMP:151])([PZ1:11],[C16:128],[J22:210],[AVR:107],[MID:232],[DGM:104],[V15:13])
+LAYOUT MAIN:(1,8)(NONE,false,50)|([C14:158],[ONC:95],[TPR:110],[ACR:87],[DDE:27])([GNT:60],[KTK:263],[CHK:298],[30A:572],[PRM:36254],[PRM:47979],[MM3:249],[CLB:916],[CLB:907],[NCC:446],[PIP:277],[LEA:277],[RTR:238],[ONS:321],[GPT:157],[KLD:246],[MH3:360],[A25:238],[RVR:285],[LEB:282],[MIR:329],[C18:268],[2XM:320],[C18:231],[OGW:168],[AKH:274],[C17:250],[M12:225],[MD1:16],[ISD:238],[DMC:236],[BLC:344],[C21:325],[DMU:247],[DMU:257],[DMU:254],[C14:285],[MH3:226],[STH:143],[MH3:351],[CHK:277])([CM2:223],[CMD:253],[SLD:296],[BRO:14],[USG:218],[MB2:147])([DMC:177],[CMA:223],[HOP:107],[CMD:257],[30A:563])([CLB:161],[CLB:111],[CLB:3],[C21:11],[CMM:184],[CMM:151],[GTC:71],[CON:117],[THB:315],[CMM:338],[EMA:17],[CMM:54],[ORI:273],[UMA:196],[JMP:119],[PHEL:6],[CLB:790],[C17:141],[CMM:530],[DRB:9],[TSB:1],[CMA:3],[PZ1:11],[C16:128],[J22:210],[AVR:107],[MID:232],[V15:13],[2X2:251],[FIN:1])([2ED:105],[DMR:314],[J16:6])([CMM:191],[C17:167],[2ED:46],[ZNR:127],[TSR:106],[PM19:9s],[CLB:780],[CM2:160])([PD3:15])
 LAYOUT SIDEBOARD:(1,1)(NONE,false,50)|([CM1:9])

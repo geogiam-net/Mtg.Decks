@@ -18,7 +18,6 @@
 1 [TSR:228] Seal of Primordium
 1 [CMM:324] Song of the Dryads
 1 [UMA:14] Daybreak Coronet
-1 [SOC:160] Pearl-Ear, Imperial Advisor
 1 [ARC:78] Armadillo Cloak
 1 [PCA:76] Rancor
 1 [BNG:7] Eidolon of Countless Battles
@@ -31,7 +30,6 @@
 1 [MH3:51] Amphibian Downpour
 1 [UMA:182] Snake Umbra
 1 [UMA:19] Heliod's Pilgrim
-1 [RAV:58] Mark of Eviction
 1 [RAV:1] Auratouched Mage
 1 [GTC:114] Alpha Authority
 1 [PC2:12] Spirit Mantle
@@ -42,7 +40,6 @@
 1 [C18:170] Bruna, Light of Alabaster
 1 [M15:36] Spectra Ward
 1 [SOC:131] Eldrazi Conscription
-1 [GPT:94] Silhana Ledgewalker
 1 [PCA:13] Three Dreams
 1 [WC02:bk327sb] City of Brass
 1 [EOC:147] Adarkar Wastes
@@ -66,24 +63,27 @@
 1 [EXP:25] Misty Rainforest
 1 [PCA:129] Terramorphic Expanse
 1 [WOE:256] Evolving Wilds
-1 [CLB:875] Stuffy Doll
 1 [MH2:480] Yavimaya, Cradle of Growth
-1 [DMR:263] Enlightened Tutor
 1 [ELD:244] Fabled Passage
 1 [RAV:153] Birds of Paradise
 1 [WOC:156] Command Tower
 1 [ALA:229] Seaside Citadel
 1 [MH1:241] Hall of Heliod's Generosity
 1 [RVR:159] Utopia Sprawl
-1 [PRM:36030] Aura of Silence
 1 [WOT:3] Grasp of Fate
-1 [M3C:170] Farewell
 1 [MB2:147] Giver of Runes
 1 [CLB:702] Mother of Runes
 1 [CON:87] Noble Hierarch
 1 [TSP:42] Spirit Loop
 1 [SHM:242] Shield of the Oversoul
 1 [CN2:178] Burgeoning
+1 [ME4:48] Energy Flux
+1 [MOR:12] Idyllic Tutor
+1 [CM2:54] Vow of Flight
+1 [CM2:148] Vow of Wildness
+1 [CLU:99] Slip Out the Back
+1 [MIR:87+] Reality Ripple
+1 [GN3:21] Vow of Duty
 SB: 1 [C18:47] Tuvasa the Sunlit
-LAYOUT MAIN:(1,8)(CMC,false,50)|([EOC:147],[CLU:275],[ATH:71],[WC02:bk327sb],[WOE:256],[ONS:316],[RAV:305],[RAV:305],[RAV:305],[RAV:305],[RAV:305],[RAV:305],[RTR:241],[RAV:292],[RAV:292],[RAV:292],[RAV:292],[MH2:476],[EXP:25],[RAV:287],[RAV:287],[RAV:287],[RAV:287],[RAV:287],[RAV:287],[ME4:250],[C16:329],[GRN:258],[PCA:129],[30A:576],[LEA:284],[ZEN:229],[MH3:440],[PRM:43584],[DSC:327],[MH2:480],[ELD:244],[WOC:156],[ALA:229],[MH1:241])([J25:178],[DSK:7],[DMR:263],[M12:178],[RAV:58],[PCA:76],[UMA:223],[UMA:184],[RAV:153],[RVR:159],[MB2:147],[CLB:702],[CON:87],[CN2:178])([GTC:114],[EMA:158],[UMA:14],[ELD:395],[TSR:228],[GPT:94],[PC2:12],[J21:722],[TSP:42])([MH3:51],[ARC:78],[PC2:55],[M12:171],[BNG:7],[JUD:111],[ONS:261],[DSK:290],[THS:14],[UMA:19],[EMA:19],[JUD:15],[SOC:160],[CMM:936],[UMA:182],[CMM:324],[DPA:86],[WOC:82],[SLD:1004],[8ED:290],[PRM:36030],[WOT:3],[SHM:242])([SLD:1723],[C18:140],[MBS:92])([C18:11],[M15:36],[CLB:875],[PCA:13],[CMR:392])([RAV:1],[C18:170],[UMA:207],[M3C:170])([SOC:131])
+LAYOUT MAIN:(1,8)(CMC,false,50)|([EOC:147],[CLU:275],[ATH:71],[WC02:bk327sb],[WOE:256],[ONS:316],[RAV:305],[RAV:305],[RAV:305],[RAV:305],[RAV:305],[RAV:305],[RTR:241],[RAV:292],[RAV:292],[RAV:292],[RAV:292],[MH2:476],[EXP:25],[RAV:287],[RAV:287],[RAV:287],[RAV:287],[RAV:287],[RAV:287],[ME4:250],[C16:329],[GRN:258],[PCA:129],[30A:576],[LEA:284],[ZEN:229],[MH3:440],[PRM:43584],[DSC:327],[MH2:480],[ELD:244],[WOC:156],[ALA:229],[MH1:241])([J25:178],[DSK:7],[M12:178],[PCA:76],[UMA:223],[UMA:184],[RAV:153],[RVR:159],[MB2:147],[CLB:702],[CON:87],[CN2:178],[CLU:99])([GTC:114],[EMA:158],[UMA:14],[ELD:395],[TSR:228],[PC2:12],[J21:722],[TSP:42],[MIR:87+])([MH3:51],[ARC:78],[PC2:55],[M12:171],[BNG:7],[JUD:111],[ONS:261],[DSK:290],[THS:14],[UMA:19],[EMA:19],[JUD:15],[CMM:936],[UMA:182],[CMM:324],[DPA:86],[WOC:82],[SLD:1004],[8ED:290],[WOT:3],[SHM:242],[ME4:48],[MOR:12],[CM2:54],[CM2:148],[GN3:21])([SLD:1723],[C18:140],[MBS:92])([C18:11],[M15:36],[PCA:13],[CMR:392])([RAV:1],[C18:170],[UMA:207])([SOC:131])
 LAYOUT SIDEBOARD:(1,1)(NONE,false,50)|([C18:47])
