@@ -1,0 +1,91 @@
+1 [MBS:15] Phyrexian Rebirth
+1 [MH3:1] Breaker of Creation
+1 [C18:76] Soul Snare
+1 [CMM:800] All Is Dust
+1 [CN2:91] Hallowed Burial
+1 [M10:24] Planar Cleansing
+1 [A25:23] Luminarch Ascension
+1 [CMR:43] Return to Dust
+1 [XLN:34] Settle the Wreckage
+1 [EMN:47] Thalia's Lancers
+1 [PBFZ:15s] Ulamog, the Ceaseless Hunger
+1 [TSR:275] Calciform Pools
+1 [MRD:205] Mind's Eye
+1 [VOC:160] Azorius Locket
+1 [C17:225] Steel Hellkite
+1 [G05:3] Sol Ring
+1 [PRM:62469] False Prophet
+1 [UMA:6] Kozilek, Butcher of Truth
+1 [2X2:280] Supreme Verdict
+1 [PZ1:133] Worn Powerstone
+1 [WWK:136] Eye of Ugin
+1 [DSC:282] Halimar Depths
+1 [STA:2] Day of Judgment
+1 [PRM:85942] Ugin, the Spirit Dragon
+1 [EMN:205] Nephalia Academy
+1 [AKR:4] Approach of the Second Sun
+1 [PEMN:70s] Mind's Dilation
+1 [BRR:101] Perilous Vault
+1 [TSP:16] Evangelize
+1 [KLR:19] Fumigate
+1 [BFZ:66] Spell Shrivel
+1 [C21:128] Rite of Replication
+1 [MH3:234] Urza's Cave
+1 [ROE:227] Eldrazi Temple
+1 [PM19:9p] Cleansing Nova
+1 [TSR:375] Dovin's Veto
+1 [BOK:4] Final Judgment
+1 [PW21:3] Wurmcoil Engine
+1 [CMA:2] Akroma's Vengeance
+1 [C20:102] Sunblast Angel
+1 [2ED:285] Tundra
+1 [CMA:277] Temple of the False God
+1 [ZEN:219] Marsh Flats
+1 [2XM:324] Mystic Gate
+1 [CM2:210] Pilgrim's Eye
+1 [KTK:233] Flooded Strand
+1 [DMR:385] Mind Stone
+1 [J22:797] Solemn Simulacrum
+1 [ME2:37] Swords to Plowshares
+1 [MH3:224] Polluted Delta
+1 [SLD:178] Wasteland
+1 [BFZ:236] Evolving Wilds
+1 [C13:1] Act of Authority
+1 [TSR:408] Mystic Sanctuary
+1 [MKC:90] Wall of Omens
+1 [SLD:710] Command Tower
+1 [CMR:710] Reliquary Tower
+1 [RIX:44] Negate
+1 [EMA:247] Tranquil Cove
+1 [BFZ:245] Shrine of the Forsaken Gods
+1 [DMC:210] Flood Plain
+1 [DMU:249] Idyllic Beachfront
+1 [C20:312] Skycloud Expanse
+1 [DMC:239] Terramorphic Expanse
+1 [LCI:273] Hidden Cataract
+1 [RVR:280] Hallowed Fountain
+9 [3ED:293] Plains
+4 [DPA:99] Island
+1 [MM3:240] Misty Rainforest
+1 [G09:9] Windswept Heath
+1 [CMM:946] Duplicant
+1 [PRM:80869] Drannith Magistrate
+1 [MH3:212] Vexing Bauble
+1 [EMA:231] Relic of Progenitus
+1 [SLZ:357] Soul-Guide Lantern
+1 [C17:79] Wing Shards
+1 [C14:5] Containment Priest
+1 [TDM:261] Mistrise Village
+1 [J22:765] Expedition Map
+1 [MBS:21] Consecrated Sphinx
+1 [3ED:46] Wrath of God
+1 [LEG:65] Mana Drain
+1 [TSR:5] Aven Mindcensor
+1 [SOS:310] Erode
+1 [M3C:170] Farewell
+1 [2X2:31] Smothering Tithe
+1 [UMA:236] Ancient Tomb
+1 [LEG:307] The Tabernacle at Pendrell Vale
+SB: 1 [WHO:156] The Second Doctor
+LAYOUT MAIN:(1,9)(CMC,false,50)|([TSR:275],[SLD:710],[ROE:227],[BFZ:236],[WWK:136],[DMC:210],[KTK:233],[DSC:282],[RVR:280],[LCI:273],[DMU:249],[DPA:99],[DPA:99],[DPA:99],[ZEN:219],[2XM:324],[TSR:408],[EMN:205],[3ED:293],[3ED:293],[3ED:293],[3ED:293],[3ED:293],[MH3:224],[CMR:710],[BFZ:245],[C20:312],[CMA:277],[DMC:239],[EMA:247],[2ED:285],[MH3:234],[SLD:178],[3ED:293],[3ED:293],[3ED:293],[DPA:99],[3ED:293],[MM3:240],[G09:9],[TDM:261])([G05:3],[C18:76],[ME2:37],[MH3:212],[EMA:231],[SLZ:357],[J22:765],[SOS:310])([TSR:375],[A25:23],[DMR:385],[RIX:44],[MKC:90],[C14:5])([C13:1],[VOC:160],[CM2:210],[BFZ:66],[PZ1:133],[C17:79],[TSR:5])([STA:2],[PRM:62469],[BRR:101],[CMR:43],[C21:128],[XLN:34],[J22:797],[2X2:280],[3ED:46],[2X2:31])([PM19:9p],[TSP:16],[KLR:19],[CN2:91],[MRD:205],[EMN:47])([CMA:2],[BOK:4],[MBS:15],[M10:24],[C17:225],[C20:102],[PW21:3],[CMM:946])([CMM:800],[AKR:4],[PEMN:70s],[MH3:1],[UMA:6],[PRM:85942],[PBFZ:15s])([PRM:80869],[LEG:65],[MBS:21],[UMA:236],[M3C:170],[LEG:307])
+LAYOUT SIDEBOARD:(1,1)(NONE,false,50)|([WHO:156])

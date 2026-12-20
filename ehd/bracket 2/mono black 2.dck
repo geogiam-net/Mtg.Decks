@@ -1,0 +1,67 @@
+1 [GRN:82] Plaguecrafter
+1 [DMR:299] Chainer, Dementia Master
+1 [CNS:116] Liliana's Specter
+1 [NCC:246] Deathbringer Regent
+1 [C14:141] Drana, Kalastria Bloodchief
+1 [CLB:871] Sol Ring
+1 [10E:174] Royal Assassin
+1 [SCG:79] Unspeakable Symbol
+1 [APC:47] Phyrexian Arena
+1 [A25:95] Laquatus's Champion
+1 [CMA:46] Ambition's Cost
+1 [TSP:136] Tendrils of Corruption
+1 [C16:246] Cauldron of Souls
+1 [RTR:67] Grave Betrayal
+1 [ELD:241] Castle Locthwain
+1 [VMA:318] Thawing Glaciers
+1 [10E:184] Underworld Dreams
+1 [C14:146] Gray Merchant of Asphodel
+1 [PM19:104s] Isareth the Awakener
+1 [GTC:61] Crypt Ghast
+1 [C17:101] Bloodhusk Ritualist
+1 [JVC:22] Mind Stone
+1 [CMM:371] Boompile
+1 [SCG:64] Decree of Pain
+1 [PZ2:70689] Bloodtracker
+1 [DDC:54] Promise of Power
+1 [10E:164] Nightmare
+1 [PW23:10] Ravenous Chupacabra
+1 [KTK:85] Retribution of the Ancients
+1 [8ED:146] Mind Sludge
+1 [M12:109] Sorin Markov
+1 [NPH:137] Hex Parasite
+1 [DOM:90] The Eldest Reborn
+1 [7ED:124] Corrupt
+1 [J25:469] Necropolis Regent
+1 [FDN:614] Tribute to Hunger
+1 [GN3:61] Sign in Blood
+1 [CMD:83] Fleshbag Marauder
+1 [TPR:93] Dark Ritual
+1 [C14:148] Magus of the Coffers
+1 [NPH:65] Life's Finale
+1 [J25:408] Bloodgift Demon
+1 [ONS:312] Barren Moor
+1 [ROE:120] Nirkana Revenant
+1 [OGW:70] Flaying Tendrils
+36 [SLD:560] Swamp
+1 [SLD:211] Sheoldred, Whispering One
+1 [PDOM:238p] Cabal Stronghold
+1 [BRC:145] Liquimetal Torque
+1 [TSR:287] Urborg, Tomb of Yawgmoth
+1 [HOU:165] Mirage Mirror
+1 [UMA:1] All Is Dust
+1 [ME4:248] Oasis
+1 [ACR:87] Black Market Connections
+1 [SLD:908] Arcane Signet
+1 [DSC:146] Massacre Girl
+1 [M13:102] Mutilate
+1 [FIN:109] Overkill
+1 [THB:237] Soul-Guide Lantern
+1 [CMM:182] Read the Bones
+1 [SOI:101] Behold the Beyond
+1 [FDN:57] Blasphemous Edict
+1 [SHM:57] Beseech the Queen
+1 [M13:98] Liliana's Shade
+SB: 1 [CHK:117] Horobi, Death's Wail
+LAYOUT MAIN:(1,9)(CMC,false,50)|([ONS:312],[PDOM:238p],[ELD:241],[ME4:248],[SLD:560],[SLD:560],[SLD:560],[SLD:560],[SLD:560],[SLD:560],[SLD:560],[SLD:560],[SLD:560],[SLD:560],[SLD:560],[SLD:560],[SLD:560],[SLD:560],[SLD:560],[SLD:560],[SLD:560],[SLD:560],[SLD:560],[SLD:560],[SLD:560],[SLD:560],[SLD:560],[SLD:560],[SLD:560],[SLD:560],[SLD:560],[SLD:560],[SLD:560],[SLD:560],[SLD:560],[SLD:560],[SLD:560],[SLD:560],[SLD:560],[SLD:560],[VMA:318],[TSR:287])([TPR:93],[NPH:137],[KTK:85],[CLB:871],[THB:237])([SLD:908],[BRC:145],[JVC:22],[GN3:61])([ACR:87],[C17:101],[OGW:70],[CMD:83],[PM19:104s],[CNS:116],[HOU:165],[FIN:109],[APC:47],[GRN:82],[CMM:182],[10E:174],[FDN:614],[10E:184],[SCG:79])([CMA:46],[PZ2:70689],[CMM:371],[GTC:61],[M13:102],[PW23:10],[TSP:136],[M13:98])([FDN:57],[J25:408],[C16:246],[DMR:299],[C14:141],[C14:146],[C14:148],[DSC:146],[8ED:146],[DDC:54],[DOM:90])([SHM:57],[7ED:124],[A25:95],[NPH:65],[J25:469],[10E:164],[ROE:120],[M12:109])([UMA:1],[SOI:101],[NCC:246],[RTR:67],[SLD:211])([SCG:64])
+LAYOUT SIDEBOARD:(1,1)(NONE,false,50)|([CHK:117])
