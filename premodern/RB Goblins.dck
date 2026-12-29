@@ -1,0 +1,29 @@
+4 [KTK:230] Bloodstained Mire
+3 [LGN:94] Gempalm Incinerator
+1 [LGN:99] Goblin Goon
+4 [USG:190] Goblin Lackey
+4 [7ED:191] Goblin Matron
+4 [ORI:151] Goblin Piledriver
+4 [M20:143] Goblin Ringleader
+1 [ONS:207] Goblin Sharpshooter
+1 [MIR:180] Goblin Tinkerer
+4 [DOM:130] Goblin Warchief
+4 [10E:219] Mogg Fanatic
+7 [MDD:298] Mountain
+4 [MMQ:324] Rishadan Port
+1 [ODY:326] Shadowblood Ridge
+3 [DOM:143] Siege-Gang Commander
+1 [DOM:144] Skirk Prospector
+3 [WWK:68] Smother
+4 [DMU:256] Sulfurous Springs
+1 [MDD:296] Swamp
+2 [TMP:330] Wasteland
+SB: 4 [JUD:62] Cabal Therapy
+SB: 2 [PLS:104] Dralnu's Crusade
+SB: 2 [ALL:78] Pyrokinesis
+SB: 2 [M21:241] Tormod's Crypt
+SB: 2 [5ED:262] Pyroblast
+SB: 2 [4ED:218] Red Elemental Blast
+SB: 1 [MIR:180] Goblin Tinkerer
+LAYOUT MAIN:(1,6)(CMC,false,50)|([KTK:230],[KTK:230],[KTK:230],[KTK:230],[MDD:298],[MDD:298],[MDD:298],[MDD:298],[MDD:298],[MDD:298],[MDD:298],[MMQ:324],[MMQ:324],[MMQ:324],[MMQ:324],[ODY:326],[DMU:256],[DMU:256],[DMU:256],[DMU:256],[MDD:296],[TMP:330],[TMP:330])([USG:190],[USG:190],[USG:190],[USG:190],[10E:219],[10E:219],[10E:219],[10E:219],[DOM:144])([ORI:151],[ORI:151],[ORI:151],[ORI:151],[MIR:180],[WWK:68],[WWK:68],[WWK:68])([LGN:94],[LGN:94],[LGN:94],[7ED:191],[7ED:191],[7ED:191],[7ED:191],[ONS:207],[DOM:130],[DOM:130],[DOM:130],[DOM:130])([LGN:99],[M20:143],[M20:143],[M20:143],[M20:143])([DOM:143],[DOM:143],[DOM:143])
+LAYOUT SIDEBOARD:(3,3)(NONE,false,50)|([JUD:62],[JUD:62],[JUD:62],[JUD:62])([PLS:104],[PLS:104])([ALL:78],[ALL:78])([M21:241],[M21:241])([5ED:262],[5ED:262])([4ED:218],[4ED:218])([MIR:180])()()

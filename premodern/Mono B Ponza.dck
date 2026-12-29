@@ -1,0 +1,28 @@
+2 [4ED:361] Mishra's Factory
+4 [MMQ:324] Rishadan Port
+4 [TMP:330] Wasteland
+14 [MDD:296] Swamp
+4 [ODY:117] Braids, Cabal Minion
+1 [ODY:161] Skeletal Scrying
+1 [10E:145] Graveborn Muse
+1 [ODY:145] Innocent Blood
+1 [ALL:45] Contagion
+2 [WWK:68] Smother
+2 [UDS:136] Powder Keg
+2 [FDN:180] Phyrexian Arena
+2 [PLS:51] Phyrexian Scuta
+4 [FDN:606] Duress
+4 [ICE:134] Icequake
+4 [10E:170] Rain of Tears
+4 [TOR:78] Rancid Earth
+4 [MMQ:129] Dark Ritual
+SB: 2 [USG:149] Planar Void
+SB: 3 [4ED:299] Black Vise
+SB: 2 [ALA:80] Infest
+SB: 1 [6ED:148] Perish
+SB: 2 [INV:119] Plague Spitter
+SB: 3 [ALL:47] Dystopia
+SB: 1 [TMP:128] Diabolic Edict
+SB: 1 [ALL:45] Contagion
+LAYOUT MAIN:(1,6)(CMC,false,50)|([4ED:361],[4ED:361],[MMQ:324],[MMQ:324],[MMQ:324],[MMQ:324],[TMP:330],[TMP:330],[TMP:330],[TMP:330],[MDD:296],[MDD:296],[MDD:296],[MDD:296],[MDD:296],[MDD:296],[MDD:296],[MDD:296],[MDD:296],[MDD:296],[MDD:296],[MDD:296],[MDD:296],[MDD:296])([ODY:161],[ODY:145],[FDN:606],[FDN:606],[FDN:606],[FDN:606],[MMQ:129],[MMQ:129],[MMQ:129],[MMQ:129])([WWK:68],[WWK:68],[UDS:136],[UDS:136])([FDN:180],[FDN:180],[ICE:134],[ICE:134],[ICE:134],[ICE:134],[10E:170],[10E:170],[10E:170],[10E:170],[TOR:78],[TOR:78],[TOR:78],[TOR:78])([ODY:117],[ODY:117],[ODY:117],[ODY:117],[10E:145],[PLS:51],[PLS:51])([ALL:45])
+LAYOUT SIDEBOARD:(3,3)(NONE,false,50)|([USG:149],[USG:149])([4ED:299],[4ED:299],[4ED:299])([ALA:80],[ALA:80])([6ED:148])([INV:119],[INV:119])([ALL:47],[ALL:47],[ALL:47])([TMP:128])([ALL:45])()

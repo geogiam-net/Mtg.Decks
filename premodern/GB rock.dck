@@ -1,0 +1,36 @@
+1 [WWK:68] Smother
+1 [VOW:210] Mulch
+1 [ODY:118] Buried Alive
+2 [JUD:62] Cabal Therapy
+2 [APC:114] Pernicious Deed
+2 [ROE:130] Vendetta
+2 [EXO:72] Recurring Nightmare
+3 [TMP:142] Living Death
+3 [FDN:606] Duress
+1 [ONS:272] Krosan Tusker
+1 [JUD:117] Genesis
+1 [10E:300*] Stampeding Wildebeests
+2 [UDS:124] Yavimaya Elder
+2 [M13:106] Ravenous Rats
+2 [APC:121] Spiritmonger
+2 [ODY:283] Wild Mongrel
+3 [ONS:278] Ravenous Baloth
+4 [STH:125] Wall of Blossoms
+4 [M12:165] Birds of Paradise
+1 [USG:322] Phyrexian Tower
+1 [STH:143] Volrath's Stronghold
+1 [10E:361*] Treetop Village
+4 [BRO:264] Llanowar Wastes
+5 [MDD:296] Swamp
+9 [MDD:301] Forest
+SB: 2 [TSB:54] Withered Wretch
+SB: 1 [ULG:49] Bone Shredder
+SB: 2 [7ED:133] Engineered Plague
+SB: 2 [M11:99] Haunting Echoes
+SB: 3 [ALA:80] Infest
+SB: 1 [ODY:145] Innocent Blood
+SB: 2 [LGN:132] Nantuko Vigilante
+SB: 1 [M19:190] Naturalize
+SB: 1 [TSB:84] Spike Feeder
+LAYOUT MAIN:(1,7)(CMC,false,50)|([MDD:301],[MDD:301],[MDD:301],[MDD:301],[MDD:301],[MDD:301],[MDD:301],[MDD:301],[MDD:301],[BRO:264],[BRO:264],[BRO:264],[BRO:264],[USG:322],[MDD:296],[MDD:296],[MDD:296],[MDD:296],[MDD:296],[10E:361*],[STH:143])([M12:165],[M12:165],[M12:165],[M12:165],[JUD:62],[JUD:62],[FDN:606],[FDN:606],[FDN:606],[ROE:130],[ROE:130])([VOW:210],[M13:106],[M13:106],[WWK:68],[STH:125],[STH:125],[STH:125],[STH:125],[ODY:283],[ODY:283])([ODY:118],[APC:114],[APC:114],[EXO:72],[EXO:72],[UDS:124],[UDS:124])([ONS:278],[ONS:278],[ONS:278],[10E:300*])([JUD:117],[TMP:142],[TMP:142],[TMP:142],[APC:121],[APC:121])([ONS:272])
+LAYOUT SIDEBOARD:(1,1)(NONE,false,50)|([TSB:54],[TSB:54],[ULG:49],[7ED:133],[7ED:133],[M11:99],[M11:99],[ALA:80],[ALA:80],[ALA:80],[ODY:145],[LGN:132],[LGN:132],[M19:190],[TSB:84])

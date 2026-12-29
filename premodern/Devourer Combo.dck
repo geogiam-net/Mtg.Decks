@@ -1,0 +1,31 @@
+4 [TMP:276] Altar of Dementia
+4 [TMP:315] Ancient Tomb
+2 [VIS:102] City of Solitude
+2 [8ED:322] City of Brass
+2 [DMU:255] Shivan Reef
+3 [EXO:143] City of Traitors
+1 [6ED:322] Crystal Vein
+4 [9ED:293] Defense Grid
+4 [ELD:126] Fling
+1 [TMP:70] Intuition
+4 [TSB:119] Gemstone Mine
+3 [TMP:294] Lotus Petal
+4 [VIS:145] Helm of Awakening
+1 [10E:335] Mind Stone
+1 [STH:138] Mox Diamond
+4 [ALL:125] Phyrexian Devourer
+2 [UDS:139] Thran Dynamo
+4 [ULG:45] Tinker
+4 [NEM:139] Tangle Wire
+4 [INV:317] Tsabo's Web
+2 [PLS:143] Treva's Ruins
+SB: 2 [7ED:235] Compost
+SB: 1 [DSK:149] Pyroclasm
+SB: 1 [DOM:161] Gaea's Blessing
+SB: 1 [UDS:134] Masticore
+SB: 2 [PLS:11] Orim's Chant
+SB: 3 [4ED:218] Red Elemental Blast
+SB: 2 [PLS:30] Rushing River
+SB: 3 [TMP:22] Hanna's Custody
+LAYOUT MAIN:(1,5)(CMC,false,50)|([TMP:315],[TMP:315],[TMP:315],[TMP:315],[8ED:322],[8ED:322],[DMU:255],[DMU:255],[EXO:143],[EXO:143],[EXO:143],[6ED:322],[TSB:119],[TSB:119],[TSB:119],[TSB:119],[TMP:294],[TMP:294],[TMP:294],[STH:138],[PLS:143],[PLS:143])([TMP:276],[TMP:276],[TMP:276],[TMP:276],[9ED:293],[9ED:293],[9ED:293],[9ED:293],[ELD:126],[ELD:126],[ELD:126],[ELD:126],[VIS:145],[VIS:145],[VIS:145],[VIS:145],[10E:335],[INV:317],[INV:317],[INV:317],[INV:317])([VIS:102],[VIS:102],[TMP:70],[ULG:45],[ULG:45],[ULG:45],[ULG:45],[NEM:139],[NEM:139],[NEM:139],[NEM:139])([UDS:139],[UDS:139])([ALL:125],[ALL:125],[ALL:125],[ALL:125])
+LAYOUT SIDEBOARD:(3,3)(NONE,false,50)|([7ED:235],[7ED:235])([DSK:149])([DOM:161])([UDS:134])([PLS:11],[PLS:11])([4ED:218],[4ED:218],[4ED:218])([PLS:30],[PLS:30])([TMP:22],[TMP:22],[TMP:22])()

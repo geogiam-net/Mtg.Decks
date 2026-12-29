@@ -1,0 +1,32 @@
+3 [MDD:301] Forest
+4 [TSB:119] Gemstone Mine
+2 [DMU:250] Karplusan Forest
+2 [MDD:292] Plains
+2 [MMQ:324] Rishadan Port
+1 [ONS:324] Secluded Steppe
+4 [10E:361*] Treetop Village
+4 [TMP:330] Wasteland
+4 [KTK:248] Windswept Heath
+4 [ODY:278] Terravore
+3 [9ED:54] Weathered Wayfarer
+4 [ODY:283] Wild Mongrel
+3 [6ED:4] Armageddon
+3 [TSB:74] Call of the Herd
+1 [M10:134] Earthquake
+2 [M19:190] Naturalize
+1 [DSK:149] Pyroclasm
+4 [ICE:54] Swords to Plowshares
+4 [STH:138] Mox Diamond
+1 [NEM:18] Seal of Cleansing
+4 [5ED:329] Sylvan Library
+SB: 4 [4ED:218] Red Elemental Blast
+SB: 1 [WTH:155] Phyrexian Furnace
+SB: 2 [DKA:17] Ray of Revelation
+SB: 1 [JOU:23] Reprisal
+SB: 3 [DSK:149] Pyroclasm
+SB: 1 [9ED:11] Circle of Protection: Red
+SB: 1 [10E:6] Aura of Silence
+SB: 1 [ICE:350] Zuran Orb
+SB: 1 [M21:241] Tormod's Crypt
+LAYOUT MAIN:(1,5)(CMC,false,50)|([MDD:301],[MDD:301],[MDD:301],[TSB:119],[TSB:119],[TSB:119],[TSB:119],[DMU:250],[DMU:250],[MDD:292],[MDD:292],[MMQ:324],[MMQ:324],[ONS:324],[10E:361*],[10E:361*],[10E:361*],[10E:361*],[TMP:330],[TMP:330],[TMP:330],[TMP:330],[KTK:248],[KTK:248],[KTK:248],[KTK:248],[STH:138],[STH:138],[STH:138],[STH:138])([9ED:54],[9ED:54],[9ED:54],[M10:134],[ICE:54],[ICE:54],[ICE:54],[ICE:54])([ODY:283],[ODY:283],[ODY:283],[ODY:283],[M19:190],[M19:190],[DSK:149],[NEM:18],[5ED:329],[5ED:329],[5ED:329],[5ED:329])([ODY:278],[ODY:278],[ODY:278],[ODY:278],[TSB:74],[TSB:74],[TSB:74])([6ED:4],[6ED:4],[6ED:4])
+LAYOUT SIDEBOARD:(3,3)(NONE,false,50)|([4ED:218],[4ED:218],[4ED:218],[4ED:218])([WTH:155])([DSK:149],[DSK:149],[DSK:149])([DKA:17],[DKA:17])([JOU:23])([9ED:11])([10E:6])([ICE:350])([M21:241])
