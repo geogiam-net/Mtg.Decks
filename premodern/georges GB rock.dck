@@ -2,13 +2,13 @@
 1 [VOW:210] Mulch
 3 [APC:114] Pernicious Deed
 2 [ROE:130] Vendetta
-2 [EXO:72] Recurring Nightmare
+1 [EXO:72] Recurring Nightmare
 1 [TMP:142] Living Death
 4 [FDN:606] Duress
 1 [JUD:117] Genesis
 2 [UDS:124] Yavimaya Elder
 3 [APC:121] Spiritmonger
-4 [ODY:283] Wild Mongrel
+3 [ODY:283] Wild Mongrel
 3 [ONS:278] Ravenous Baloth
 4 [STH:125] Wall of Blossoms
 4 [M12:165] Birds of Paradise
@@ -16,10 +16,12 @@
 1 [STH:143] Volrath's Stronghold
 4 [BRO:264] Llanowar Wastes
 5 [MDD:296] Swamp
-11 [MDD:301] Forest
+10 [MDD:301] Forest
 1 [PCY:126] Spore Frog
-1 [CMD:74] Buried Alive
+2 [CMD:74] Buried Alive
 1 [JUD:62] Cabal Therapy
+1 [CM2:58] Bane of the Living
+1 [LGN:132] Nantuko Vigilante
 SB: 2 [TSB:54] Withered Wretch
 SB: 1 [ULG:49] Bone Shredder
 SB: 1 [7ED:133] Engineered Plague
@@ -30,5 +32,5 @@ SB: 1 [APC:114] Pernicious Deed
 SB: 1 [TSB:84] Spike Feeder
 SB: 1 [JUD:62] Cabal Therapy
 SB: 1 [LGN:132] Nantuko Vigilante
-LAYOUT MAIN:(1,6)(CMC,false,50)|([MDD:301],[MDD:301],[MDD:301],[MDD:301],[MDD:301],[MDD:301],[MDD:301],[MDD:301],[MDD:301],[MDD:301],[MDD:301],[BRO:264],[BRO:264],[BRO:264],[BRO:264],[USG:322],[MDD:296],[MDD:296],[MDD:296],[MDD:296],[MDD:296],[STH:143])([M12:165],[M12:165],[M12:165],[M12:165],[FDN:606],[FDN:606],[FDN:606],[FDN:606],[ROE:130],[ROE:130],[JUD:62],[PCY:126])([VOW:210],[WWK:68],[STH:125],[STH:125],[STH:125],[STH:125],[ODY:283],[ODY:283],[ODY:283],[ODY:283])([APC:114],[APC:114],[APC:114],[EXO:72],[EXO:72],[UDS:124],[UDS:124],[CMD:74])([ONS:278],[ONS:278],[ONS:278])([JUD:117],[TMP:142],[APC:121],[APC:121],[APC:121])
+LAYOUT MAIN:(1,6)(CMC,false,50)|([MDD:301],[MDD:301],[MDD:301],[MDD:301],[MDD:301],[MDD:301],[MDD:301],[MDD:301],[MDD:301],[MDD:301],[BRO:264],[BRO:264],[BRO:264],[BRO:264],[USG:322],[MDD:296],[MDD:296],[MDD:296],[MDD:296],[MDD:296],[STH:143])([M12:165],[M12:165],[M12:165],[M12:165],[FDN:606],[FDN:606],[FDN:606],[FDN:606],[ROE:130],[ROE:130],[JUD:62],[PCY:126])([VOW:210],[WWK:68],[STH:125],[STH:125],[STH:125],[STH:125],[ODY:283],[ODY:283],[ODY:283])([APC:114],[APC:114],[APC:114],[EXO:72],[UDS:124],[UDS:124],[CMD:74],[CMD:74],[CM2:58],[LGN:132])([ONS:278],[ONS:278],[ONS:278])([JUD:117],[TMP:142],[APC:121],[APC:121],[APC:121])
 LAYOUT SIDEBOARD:(3,4)(NONE,false,50)|([TSB:54],[TSB:54])([APC:114])([ALA:80],[ALA:80],[ALA:80])([7ED:133])([M19:190],[M19:190])([TSB:84])([M11:99],[M11:99])([ULG:49])([JUD:62])([LGN:132])()()
